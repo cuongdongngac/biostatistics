@@ -8,7 +8,7 @@ aside: false
 
 <div class="book-hero">
   <div class="book-hero-cover">
-    <img src="/figs/cover.jpg" alt="Biostatistics Book Cover" />
+    <img src="/figs/cover.png" alt="Biostatistics Book Cover" />
   </div>
   <div class="book-hero-info">
     <div class="book-hero-badge">Trọn bộ 2 chương đầu · Song ngữ Anh–Việt · Offline PWA</div>
