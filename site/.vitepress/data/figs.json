@@ -1,0 +1,2672 @@
+{
+  "generatedAt": "2026-12-28T14:01:25.621Z",
+  "count": 102,
+  "byCode": {
+    "2.4.1": {
+      "id": "fig-2-4-1",
+      "code": "2.4.1",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/do-luong-mo-ta",
+      "srcEn": "/figs/ch02/fig-2-4-1.png",
+      "srcVi": "/figs-vi/ch02/fig-2-4-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.4.1 Three histograms illustrating skewness.",
+      "captionVi": "Hình 2.4.1 Ba histogram minh họa độ lệch."
+    },
+    "2.5.1": {
+      "id": "fig-2-5-1",
+      "code": "2.5.1",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/do-luong-mo-ta",
+      "srcEn": "/figs/ch02/fig-2-5-1.png",
+      "srcVi": "/figs-vi/ch02/fig-2-5-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.5.1 Two frequency distributions with equal means but different amounts of dispersion.",
+      "captionVi": "Hình 2.5.1 Hai phân phối cùng trung bình nhưng độ phân tán khác nhau."
+    },
+    "2.5.4": {
+      "id": "fig-2-5-4",
+      "code": "2.5.4",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/do-luong-mo-ta",
+      "srcEn": "/figs/ch02/fig-2-5-4.png",
+      "srcVi": "/figs-vi/ch02/fig-2-5-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.5.4 Three histograms representing kurtosis.",
+      "captionVi": "Hình 2.5.4 Ba histogram minh họa độ nhọn."
+    },
+    "2.5.5": {
+      "id": "fig-2-5-5",
+      "code": "2.5.5",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/do-luong-mo-ta",
+      "srcEn": "/figs/ch02/fig-2-5-5.png",
+      "srcVi": "/figs-vi/ch02/fig-2-5-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.5.5 Box-and-whisker plot for Example 2.5.5.",
+      "captionVi": "Hình 2.5.5 Biểu đồ hộp–râu cho Ví dụ 2.5.5."
+    },
+    "2.5.6": {
+      "id": "fig-2-5-6",
+      "code": "2.5.6",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/do-luong-mo-ta",
+      "srcEn": "/figs/ch02/fig-2-5-6.png",
+      "srcVi": "/figs-vi/ch02/fig-2-5-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.5.6 Box-and-whisker plot constructed by MINITAB (left) and by NCSS (right) from the data of Table 2.5.1.",
+      "captionVi": "Hình 2.5.6 Biểu đồ hộp–râu vẽ bằng MINITAB (trái) và NCSS (phải) từ dữ liệu Bảng 2.5.1."
+    },
+    "2.2.1": {
+      "id": "fig-2-2-1",
+      "code": "2.2.1",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/mo-dau-thong-ke-mo-ta",
+      "srcEn": "/figs/ch02/fig-2-2-1.png",
+      "srcVi": "/figs-vi/ch02/fig-2-2-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.2.1 MINITAB dialog box for Example 2.2.1.",
+      "captionVi": "Hình 2.2.1 Hộp thoại MINITAB dùng trong Ví dụ 2.2.1."
+    },
+    "2.3.2": {
+      "id": "fig-2-3-2",
+      "code": "2.3.2",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/mo-dau-thong-ke-mo-ta",
+      "srcEn": "/figs/ch02/fig-2-3-2.png",
+      "srcVi": "/figs-vi/ch02/fig-2-3-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.3.2 Histogram of ages of 189 subjects from Table 2.3.1.",
+      "captionVi": "Hình 2.3.2 Histogram tuổi của 189 đối tượng trong Bảng 2.3.1."
+    },
+    "2.3.4": {
+      "id": "fig-2-3-4",
+      "code": "2.3.4",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/mo-dau-thong-ke-mo-ta",
+      "srcEn": "/figs/ch02/fig-2-3-4.png",
+      "srcVi": "/figs-vi/ch02/fig-2-3-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.3.4 Frequency polygon for the ages of 189 subjects shown in Table 2.2.1.",
+      "captionVi": "Hình 2.3.4 Đa giác tần số tuổi của 189 đối tượng trong Bảng 2.2.1."
+    },
+    "2.3.5": {
+      "id": "fig-2-3-5",
+      "code": "2.3.5",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/mo-dau-thong-ke-mo-ta",
+      "srcEn": "/figs/ch02/fig-2-3-5.png",
+      "srcVi": "/figs-vi/ch02/fig-2-3-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.3.5 Histogram and frequency polygon for the ages of 189 subjects shown in Table 2.2.1.",
+      "captionVi": "Hình 2.3.5 Histogram kết hợp đa giác tần số tuổi của 189 đối tượng trong Bảng 2.2.1."
+    },
+    "2.3.7": {
+      "id": "fig-2-3-7",
+      "code": "2.3.7",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/mo-dau-thong-ke-mo-ta",
+      "srcEn": "/figs/ch02/fig-2-3-7.png",
+      "srcVi": "/figs-vi/ch02/fig-2-3-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.3.7 Stem-and-leaf display prepared by MINITAB from the data on subjects' ages shown in Table 2.2.1.",
+      "captionVi": "Hình 2.3.7 Biểu đồ thân–lá do MINITAB vẽ từ dữ liệu tuổi trong Bảng 2.2.1 (Hình 2.3.8 dùng khoảng lớp 5)."
+    },
+    "2.3.8": {
+      "id": "fig-2-3-7",
+      "code": "2.3.8",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/mo-dau-thong-ke-mo-ta",
+      "srcEn": "/figs/ch02/fig-2-3-7.png",
+      "srcVi": "/figs-vi/ch02/fig-2-3-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.3.7 Stem-and-leaf display prepared by MINITAB from the data on subjects' ages shown in Table 2.2.1.",
+      "captionVi": "Hình 2.3.7 Biểu đồ thân–lá do MINITAB vẽ từ dữ liệu tuổi trong Bảng 2.2.1 (Hình 2.3.8 dùng khoảng lớp 5)."
+    },
+    "4.1": {
+      "id": "fig-4-1",
+      "code": "4.1",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "srcEn": "/figs/ch04/fig-4-1.png",
+      "srcVi": "/figs-vi/ch04/fig-4-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.1 Graphical representation of the probability distribution in Table 4.2.2.",
+      "captionVi": "Hình 4.1 Biểu diễn bằng đồ thị phân phối xác suất ở Bảng 4.2.2."
+    },
+    "4.2": {
+      "id": "fig-4-2",
+      "code": "4.2",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "srcEn": "/figs/ch04/fig-4-2.png",
+      "srcVi": "/figs-vi/ch04/fig-4-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.2 Cumulative probability distribution (ogive) of Example 4.2.1.",
+      "captionVi": "Hình 4.2 Phân phối xác suất tích lũy (ogive) của Ví dụ 4.2.1."
+    },
+    "4.3": {
+      "id": "fig-4-3",
+      "code": "4.3",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "srcEn": "/figs/ch04/fig-4-3.png",
+      "srcVi": "/figs-vi/ch04/fig-4-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.3 Schematic representation of solutions to Example 4.3.4 (relevant numbers of successes and failures circled).",
+      "captionVi": "Hình 4.3 Sơ đồ lời giải Ví dụ 4.3.4 (khoanh tròn số thành công và thất bại liên quan)."
+    },
+    "4.4": {
+      "id": "fig-4-4",
+      "code": "4.4",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "srcEn": "/figs/ch04/fig-4-4.png",
+      "srcVi": "/figs-vi/ch04/fig-4-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.4 Excel calculation of individual binomial probabilities (book Fig. 4.3.2).",
+      "captionVi": "Hình 4.4 Tính xác suất nhị thức đơn bằng Excel (Hình 4.3.2 trong sách)."
+    },
+    "4.5": {
+      "id": "fig-4-5",
+      "code": "4.5",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "srcEn": "/figs/ch04/fig-4-5.png",
+      "srcVi": "/figs-vi/ch04/fig-4-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.5 Histogram from many values with small class intervals.",
+      "captionVi": "Hình 4.5 Histogram từ nhiều giá trị với khoảng lớp nhỏ."
+    },
+    "4.6": {
+      "id": "fig-4-6",
+      "code": "4.6",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "srcEn": "/figs/ch04/fig-4-6.png",
+      "srcVi": "/figs-vi/ch04/fig-4-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.6 Graphical representation of a continuous distribution.",
+      "captionVi": "Hình 4.6 Biểu diễn bằng đồ thị một phân phối liên tục."
+    },
+    "4.7": {
+      "id": "fig-4-7",
+      "code": "4.7",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "srcEn": "/figs/ch04/fig-4-7.png",
+      "srcVi": "/figs-vi/ch04/fig-4-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.7 Area between a and b under a continuous distribution.",
+      "captionVi": "Hình 4.7 Diện tích giữa a và b dưới phân phối liên tục."
+    },
+    "4.8": {
+      "id": "fig-4-8",
+      "code": "4.8",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "srcEn": "/figs/ch04/fig-4-8.png",
+      "srcVi": "/figs-vi/ch04/fig-4-8.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.8 Graph of a normal distribution.",
+      "captionVi": "Hình 4.8 Đồ thị một phân phối chuẩn."
+    },
+    "4.9": {
+      "id": "fig-4-9",
+      "code": "4.9",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "srcEn": "/figs/ch04/fig-4-9.png",
+      "srcVi": "/figs-vi/ch04/fig-4-9.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.9 Subdivision of the area under the normal curve (approximate).",
+      "captionVi": "Hình 4.9 Chia diện tích dưới đường cong chuẩn (xấp xỉ)."
+    },
+    "4.10": {
+      "id": "fig-4-10",
+      "code": "4.10",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "srcEn": "/figs/ch04/fig-4-10.png",
+      "srcVi": "/figs-vi/ch04/fig-4-10.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.10 Three normal distributions with different means, same variability.",
+      "captionVi": "Hình 4.10 Ba phân phối chuẩn khác trung bình, cùng độ biến thiên."
+    },
+    "4.11": {
+      "id": "fig-4-11",
+      "code": "4.11",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "srcEn": "/figs/ch04/fig-4-11.png",
+      "srcVi": "/figs-vi/ch04/fig-4-11.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.11 Three normal distributions with different standard deviations, same mean.",
+      "captionVi": "Hình 4.11 Ba phân phối chuẩn khác độ lệch chuẩn, cùng trung bình."
+    },
+    "4.12": {
+      "id": "fig-4-12",
+      "code": "4.12",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "srcEn": "/figs/ch04/fig-4-12.png",
+      "srcVi": "/figs-vi/ch04/fig-4-12.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.12 The standard normal distribution.",
+      "captionVi": "Hình 4.12 Phân phối chuẩn tắc."
+    },
+    "4.13": {
+      "id": "fig-4-13",
+      "code": "4.13",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "srcEn": "/figs/ch04/fig-4-13.png",
+      "srcVi": "/figs-vi/ch04/fig-4-13.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.13 Area given by Appendix Table D.",
+      "captionVi": "Hình 4.13 Diện tích mà Bảng D phụ lục cho."
+    },
+    "4.14": {
+      "id": "fig-4-14",
+      "code": "4.14",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "srcEn": "/figs/ch04/fig-4-14.png",
+      "srcVi": "/figs-vi/ch04/fig-4-14.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.14 Area between $-\\infty$ and $z = 2$.",
+      "captionVi": "Hình 4.14 Diện tích giữa $-\\infty$ và $z = 2$."
+    },
+    "4.15": {
+      "id": "fig-4-15",
+      "code": "4.15",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "srcEn": "/figs/ch04/fig-4-15.png",
+      "srcVi": "/figs-vi/ch04/fig-4-15.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.15 Standard normal curve showing $P(-2.55 < z < 2.55)$.",
+      "captionVi": "Hình 4.15 Đường cong chuẩn tắc với $P(-2{,}55 < z < 2{,}55)$."
+    },
+    "4.16": {
+      "id": "fig-4-16",
+      "code": "4.16",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "srcEn": "/figs/ch04/fig-4-16.png",
+      "srcVi": "/figs-vi/ch04/fig-4-16.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.16 Proportion of $z$ values between $-2.74$ and $1.53$.",
+      "captionVi": "Hình 4.16 Tỷ lệ giá trị $z$ giữa $-2{,}74$ và $1{,}53$."
+    },
+    "4.17": {
+      "id": "fig-4-17",
+      "code": "4.17",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "srcEn": "/figs/ch04/fig-4-17.png",
+      "srcVi": "/figs-vi/ch04/fig-4-17.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.17 Standard normal distribution showing $P(z \\ge 2.71)$.",
+      "captionVi": "Hình 4.17 Phân phối chuẩn tắc với $P(z \\ge 2{,}71)$."
+    },
+    "4.18": {
+      "id": "fig-4-18",
+      "code": "4.18",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "srcEn": "/figs/ch04/fig-4-18.png",
+      "srcVi": "/figs-vi/ch04/fig-4-18.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.18 Standard normal curve showing $P(.84 \\le z \\le 2.45)$.",
+      "captionVi": "Hình 4.18 Đường cong chuẩn tắc với $P(0{,}84 \\le z \\le 2{,}45)$."
+    },
+    "4.19": {
+      "id": "fig-4-19",
+      "code": "4.19",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "srcEn": "/figs/ch04/fig-4-19.png",
+      "srcVi": "/figs-vi/ch04/fig-4-19.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.19 Normal distribution of children's upright time (Example 4.7.1).",
+      "captionVi": "Hình 4.19 Phân phối chuẩn thời gian đứng của trẻ (Ví dụ 4.7.1)."
+    },
+    "4.20": {
+      "id": "fig-4-20",
+      "code": "4.20",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "srcEn": "/figs/ch04/fig-4-20.png",
+      "srcVi": "/figs-vi/ch04/fig-4-20.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.20 The $x$ distribution and the corresponding standard normal ($z$) distribution.",
+      "captionVi": "Hình 4.20 Phân phối $x$ và phân phối chuẩn tắc ($z$) tương ứng."
+    },
+    "4.21": {
+      "id": "fig-4-21",
+      "code": "4.21",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "srcEn": "/figs/ch04/fig-4-21.png",
+      "srcVi": "/figs-vi/ch04/fig-4-21.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.21 Distribution of ammonia concentration and the corresponding $z$ distribution (Example 4.7.2).",
+      "captionVi": "Hình 4.21 Phân phối nồng độ amoniac và phân phối $z$ tương ứng (Ví dụ 4.7.2)."
+    },
+    "5.3.1": {
+      "id": "fig-5-3-1",
+      "code": "5.3.1",
+      "chapter": "ch05",
+      "pageUrl": "/ch05/phan-phoi-mau",
+      "srcEn": "/figs/ch05/fig-5-3-1.png",
+      "srcVi": "/figs-vi/ch05/fig-5-3-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 5.3.1 Distribution of the population and sampling distribution of $\\bar{x}$ (Example 5.3.1).",
+      "captionVi": "Hình 5.3.1 Phân phối của quần thể và phân phối chọn mẫu của $\\bar{x}$ (Ví dụ 5.3.1)."
+    },
+    "5.3.2": {
+      "id": "fig-5-3-2",
+      "code": "5.3.2",
+      "chapter": "ch05",
+      "pageUrl": "/ch05/phan-phoi-mau",
+      "srcEn": "/figs/ch05/fig-5-3-2.png",
+      "srcVi": "/figs-vi/ch05/fig-5-3-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 5.3.2 Population distribution, sampling distribution of $\\bar{x}$ ($n = 10$), and standard normal distribution (Example 5.3.2).",
+      "captionVi": "Hình 5.3.2 Phân phối quần thể, phân phối chọn mẫu của $\\bar{x}$ ($n = 10$) và phân phối chuẩn tắc (Ví dụ 5.3.2)."
+    },
+    "5.4.1": {
+      "id": "fig-5-4-1",
+      "code": "5.4.1",
+      "chapter": "ch05",
+      "pageUrl": "/ch05/phan-phoi-mau",
+      "srcEn": "/figs/ch05/fig-5-4-1.png",
+      "srcVi": "/figs-vi/ch05/fig-5-4-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 5.4.1 Sampling distribution of $\\bar{x}_1 - \\bar{x}_2$ when there is no difference between population means (Example 5.4.1).",
+      "captionVi": "Hình 5.4.1 Phân phối chọn mẫu của $\\bar{x}_1 - \\bar{x}_2$ khi hai quần thể không khác biệt (Ví dụ 5.4.1)."
+    },
+    "5.4.2": {
+      "id": "fig-5-4-2",
+      "code": "5.4.2",
+      "chapter": "ch05",
+      "pageUrl": "/ch05/phan-phoi-mau",
+      "srcEn": "/figs/ch05/fig-5-4-2.png",
+      "srcVi": "/figs-vi/ch05/fig-5-4-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 5.4.2 Sampling distribution of $\\bar{x}_1 - \\bar{x}_2$ and the corresponding standard normal distribution (home-visit example).",
+      "captionVi": "Hình 5.4.2 Phân phối chọn mẫu của $\\bar{x}_1 - \\bar{x}_2$ và phân phối chuẩn tắc tương ứng (ví dụ thăm nhà)."
+    },
+    "6.2.1": {
+      "id": "fig-6-2-1",
+      "code": "6.2.1",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/uoc-luong",
+      "srcEn": "/figs/ch06/fig-6-2-1.png",
+      "srcVi": "/figs-vi/ch06/fig-6-2-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.2.1 The 95 percent confidence interval for $\\mu$.",
+      "captionVi": "Hình 6.2.1 Khoảng tin cậy 95% cho $\\mu$."
+    },
+    "6.3.1": {
+      "id": "fig-6-3-1",
+      "code": "6.3.1",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/uoc-luong",
+      "srcEn": "/figs/ch06/fig-6-3-1.png",
+      "srcVi": "/figs-vi/ch06/fig-6-3-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.3.1 The *t* distribution for different degrees-of-freedom values.",
+      "captionVi": "Hình 6.3.1 Phân phối *t* với các giá trị bậc tự do khác nhau."
+    },
+    "6.3.2": {
+      "id": "fig-6-3-2",
+      "code": "6.3.2",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/uoc-luong",
+      "srcEn": "/figs/ch06/fig-6-3-2.png",
+      "srcVi": "/figs-vi/ch06/fig-6-3-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.3.2 Comparison of normal distribution and *t* distribution.",
+      "captionVi": "Hình 6.3.2 So sánh phân phối chuẩn và phân phối *t*."
+    },
+    "6.3.3": {
+      "id": "fig-6-3-3",
+      "code": "6.3.3",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/uoc-luong",
+      "srcEn": "/figs/ch06/fig-6-3-3.png",
+      "srcVi": "/figs-vi/ch06/fig-6-3-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.3.3 Flowchart for use in deciding between *z* and *t* when making inferences about population means. (*Use a nonparametric procedure. See Chapter 13.)",
+      "captionVi": "Hình 6.3.3 Lưu đồ quyết định dùng *z* hay *t* khi suy luận về trung bình quần thể. (*Dùng thủ tục phi tham số. Xem Chương 13.)"
+    },
+    "6.4.1": {
+      "id": "fig-6-4-1",
+      "code": "6.4.1",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/uoc-luong",
+      "srcEn": "/figs/ch06/fig-6-4-1.png",
+      "srcVi": "/figs-vi/ch06/fig-6-4-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.4.1 Flowchart for use in deciding whether the reliability factor should be $z$, $t$, or $t'$ when making inferences about the difference between two population means. (*Use a nonparametric procedure. See Chapter 13.)",
+      "captionVi": "Hình 6.4.1 Lưu đồ quyết định hệ số tin cậy nên là $z$, $t$ hay $t'$ khi suy luận về hiệu hai trung bình quần thể. (*Dùng thủ tục phi tham số. Xem Chương 13.)"
+    },
+    "6.9.1": {
+      "id": "fig-6-9-1",
+      "code": "6.9.1",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/uoc-luong",
+      "srcEn": "/figs/ch06/fig-6-9-1.png",
+      "srcVi": "/figs-vi/ch06/fig-6-9-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.9.1 Chi-square distributions for several values of degrees of freedom $k$.",
+      "captionVi": "Hình 6.9.1 Các phân phối khi bình phương với nhiều giá trị bậc tự do $k$."
+    },
+    "6.10.1": {
+      "id": "fig-6-10-1",
+      "code": "6.10.1",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/uoc-luong",
+      "srcEn": "/figs/ch06/fig-6-10-1.png",
+      "srcVi": "/figs-vi/ch06/fig-6-10-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.10.1 The *F* distribution for various degrees of freedom.",
+      "captionVi": "Hình 6.10.1 Phân phối *F* với các bậc tự do khác nhau."
+    },
+    "7.7.1": {
+      "id": "fig-7-7-1",
+      "code": "7.7.1",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet-2",
+      "srcEn": "/figs/ch07/fig-7-7-1.png",
+      "srcVi": "/figs-vi/ch07/fig-7-7-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.7.1 Rejection and nonrejection regions for Example 7.7.1.",
+      "captionVi": "Hình 7.7.1 Miền bác bỏ và miền không bác bỏ cho Ví dụ 7.7.1."
+    },
+    "7.8.1": {
+      "id": "fig-7-8-1",
+      "code": "7.8.1",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet-2",
+      "srcEn": "/figs/ch07/fig-7-8-1.png",
+      "srcVi": "/figs-vi/ch07/fig-7-8-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.8.1 Rejection and nonrejection regions, Example 7.8.1.",
+      "captionVi": "Hình 7.8.1 Miền bác bỏ và miền không bác bỏ, Ví dụ 7.8.1."
+    },
+    "7.9.1": {
+      "id": "fig-7-9-1",
+      "code": "7.9.1",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet-2",
+      "srcEn": "/figs/ch07/fig-7-9-1.png",
+      "srcVi": "/figs-vi/ch07/fig-7-9-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.9.1 Size of &beta; for selected alternative values, Example 7.9.1.",
+      "captionVi": "Hình 7.9.1 Độ lớn của &beta; cho các giá trị đối chọn lọc, Ví dụ 7.9.1."
+    },
+    "7.9.2": {
+      "id": "fig-7-9-2",
+      "code": "7.9.2",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet-2",
+      "srcEn": "/figs/ch07/fig-7-9-2.png",
+      "srcVi": "/figs-vi/ch07/fig-7-9-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.9.2 Power curve for Example 7.9.1.",
+      "captionVi": "Hình 7.9.2 Đường cong lực cho Ví dụ 7.9.1."
+    },
+    "7.9.3": {
+      "id": "fig-7-9-3",
+      "code": "7.9.3",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet-2",
+      "srcEn": "/figs/ch07/fig-7-9-3.png",
+      "srcVi": "/figs-vi/ch07/fig-7-9-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.9.3 &beta; calculated for &mu; = 55.",
+      "captionVi": "Hình 7.9.3 &beta; tính cho &mu; = 55."
+    },
+    "7.9.4": {
+      "id": "fig-7-9-4",
+      "code": "7.9.4",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet-2",
+      "srcEn": "/figs/ch07/fig-7-9-4.png",
+      "srcVi": "/figs-vi/ch07/fig-7-9-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.9.4 Power curve for Example 7.9.2.",
+      "captionVi": "Hình 7.9.4 Đường cong lực cho Ví dụ 7.9.2."
+    },
+    "7.10.1": {
+      "id": "fig-7-10-1",
+      "code": "7.10.1",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet-2",
+      "srcEn": "/figs/ch07/fig-7-10-1.png",
+      "srcVi": "/figs-vi/ch07/fig-7-10-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.10.1 Graphic representation of relationships in determination of sample size to control both type I and type II errors.",
+      "captionVi": "Hình 7.10.1 Minh họa quan hệ khi xác định cỡ mẫu để kiểm soát cả sai lầm loại I và loại II."
+    },
+    "7.1.2": {
+      "id": "fig-7-1-2",
+      "code": "7.1.2",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet",
+      "srcEn": "/figs/ch07/fig-7-1-2.png",
+      "srcVi": "/figs-vi/ch07/fig-7-1-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.1.2 Steps in the hypothesis testing procedure.",
+      "captionVi": "Hình 7.1.2 Các bước của quy trình kiểm định giả thuyết."
+    },
+    "7.2.1": {
+      "id": "fig-7-2-1",
+      "code": "7.2.1",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet",
+      "srcEn": "/figs/ch07/fig-7-2-1.png",
+      "srcVi": "/figs-vi/ch07/fig-7-2-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.2.1 Rejection and nonrejection regions for Example 7.2.1.",
+      "captionVi": "Hình 7.2.1 Miền bác bỏ và miền không bác bỏ cho Ví dụ 7.2.1."
+    },
+    "7.2.2": {
+      "id": "fig-7-2-2",
+      "code": "7.2.2",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet",
+      "srcEn": "/figs/ch07/fig-7-2-2.png",
+      "srcVi": "/figs-vi/ch07/fig-7-2-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.2.2 Rejection and nonrejection regions for Example 7.2.2.",
+      "captionVi": "Hình 7.2.2 Miền bác bỏ và miền không bác bỏ cho Ví dụ 7.2.2."
+    },
+    "7.2.3": {
+      "id": "fig-7-2-3",
+      "code": "7.2.3",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet",
+      "srcEn": "/figs/ch07/fig-7-2-3.png",
+      "srcVi": "/figs-vi/ch07/fig-7-2-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.2.3 Rejection and nonrejection regions for Example 7.2.3.",
+      "captionVi": "Hình 7.2.3 Miền bác bỏ và miền không bác bỏ cho Ví dụ 7.2.3."
+    },
+    "7.2.4": {
+      "id": "fig-7-2-4",
+      "code": "7.2.4",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet",
+      "srcEn": "/figs/ch07/fig-7-2-4.png",
+      "srcVi": "/figs-vi/ch07/fig-7-2-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.2.4 Determination of p value for Example 7.2.3.",
+      "captionVi": "Hình 7.2.4 Xác định giá trị p cho Ví dụ 7.2.3."
+    },
+    "7.2.5": {
+      "id": "fig-7-2-5",
+      "code": "7.2.5",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet",
+      "srcEn": "/figs/ch07/fig-7-2-5.png",
+      "srcVi": "/figs-vi/ch07/fig-7-2-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.2.5 Rejection and nonrejection regions for Example 7.2.4.",
+      "captionVi": "Hình 7.2.5 Miền bác bỏ và miền không bác bỏ cho Ví dụ 7.2.4."
+    },
+    "7.3.1": {
+      "id": "fig-7-3-1",
+      "code": "7.3.1",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet",
+      "srcEn": "/figs/ch07/fig-7-3-1.png",
+      "srcVi": "/figs-vi/ch07/fig-7-3-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.3.1 Rejection and nonrejection regions for Example 7.3.1.",
+      "captionVi": "Hình 7.3.1 Miền bác bỏ và miền không bác bỏ cho Ví dụ 7.3.1."
+    },
+    "7.4.1": {
+      "id": "fig-7-4-1",
+      "code": "7.4.1",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet",
+      "srcEn": "/figs/ch07/fig-7-4-1.png",
+      "srcVi": "/figs-vi/ch07/fig-7-4-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.4.1 Rejection and nonrejection regions for Example 7.4.1.",
+      "captionVi": "Hình 7.4.1 Miền bác bỏ và miền không bác bỏ cho Ví dụ 7.4.1."
+    },
+    "8.2.1": {
+      "id": "fig-8-2-1",
+      "code": "8.2.1",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/phan-tich-phuong-sai",
+      "srcEn": "/figs/ch08/fig-8-2-1.png",
+      "srcVi": "/figs-vi/ch08/fig-8-2-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.2.1 Allocation of subjects to treatments, completely randomized design.",
+      "captionVi": "Hình 8.2.1 Phân bổ đối tượng vào các nghiệm thức, thiết kế hoàn toàn ngẫu nhiên."
+    },
+    "8.2.2": {
+      "id": "fig-8-2-2",
+      "code": "8.2.2",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/phan-tich-phuong-sai",
+      "srcEn": "/figs/ch08/fig-8-2-2.png",
+      "srcVi": "/figs-vi/ch08/fig-8-2-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.2.2 Populations in a completely randomized design when H0 is true and assumptions are met.",
+      "captionVi": "Hình 8.2.2 Các quần thể trong thiết kế hoàn toàn ngẫu nhiên khi H0 đúng và các giả định thỏa mãn."
+    },
+    "8.2.3": {
+      "id": "fig-8-2-3",
+      "code": "8.2.3",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/phan-tich-phuong-sai",
+      "srcEn": "/figs/ch08/fig-8-2-3.png",
+      "srcVi": "/figs-vi/ch08/fig-8-2-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.2.3 Populations when assumptions hold but H0 is false (no two means equal).",
+      "captionVi": "Hình 8.2.3 Các quần thể khi giả định thỏa nhưng H0 sai (không có hai trung bình nào bằng nhau)."
+    },
+    "8.2.4": {
+      "id": "fig-8-2-4",
+      "code": "8.2.4",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/phan-tich-phuong-sai",
+      "srcEn": "/figs/ch08/fig-8-2-4.png",
+      "srcVi": "/figs-vi/ch08/fig-8-2-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.2.4 Selenium content of four meat types (Example 8.2.1).",
+      "captionVi": "Hình 8.2.4 Hàm lượng selen của bốn loại thịt (Ví dụ 8.2.1)."
+    },
+    "8.2.5": {
+      "id": "fig-8-2-5",
+      "code": "8.2.5",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/phan-tich-phuong-sai",
+      "srcEn": "/figs/ch08/fig-8-2-5.png",
+      "srcVi": "/figs-vi/ch08/fig-8-2-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.2.5 MINITAB procedure and output for Example 8.2.1.",
+      "captionVi": "Hình 8.2.5 Thủ tục và kết quả MINITAB cho Ví dụ 8.2.1."
+    },
+    "8.2.6": {
+      "id": "fig-8-2-6",
+      "code": "8.2.6",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/phan-tich-phuong-sai",
+      "srcEn": "/figs/ch08/fig-8-2-6.png",
+      "srcVi": "/figs-vi/ch08/fig-8-2-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.2.6 Partial SAS printout for Example 8.2.1.",
+      "captionVi": "Hình 8.2.6 Kết quả SAS (trích) cho Ví dụ 8.2.1."
+    },
+    "8.2.7": {
+      "id": "fig-8-2-7",
+      "code": "8.2.7",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/phan-tich-phuong-sai",
+      "srcEn": "/figs/ch08/fig-8-2-7.png",
+      "srcVi": "/figs-vi/ch08/fig-8-2-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.2.7 Side-by-side boxplots for Example 8.2.1.",
+      "captionVi": "Hình 8.2.7 Các biểu đồ hộp cạnh nhau cho Ví dụ 8.2.1."
+    },
+    "8.2.8": {
+      "id": "fig-8-2-8",
+      "code": "8.2.8",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/phan-tich-phuong-sai",
+      "srcEn": "/figs/ch08/fig-8-2-8.png",
+      "srcVi": "/figs-vi/ch08/fig-8-2-8.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.2.8 SAS multiple comparisons for Example 8.2.1.",
+      "captionVi": "Hình 8.2.8 So sánh bội bằng SAS cho Ví dụ 8.2.1."
+    },
+    "8.2.9": {
+      "id": "fig-8-2-9",
+      "code": "8.2.9",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/phan-tich-phuong-sai",
+      "srcEn": "/figs/ch08/fig-8-2-9.png",
+      "srcVi": "/figs-vi/ch08/fig-8-2-9.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.2.9 SPSS output for Tukey's HSD, Example 8.2.1.",
+      "captionVi": "Hình 8.2.9 Kết quả SPSS cho HSD của Tukey, Ví dụ 8.2.1."
+    },
+    "8.2.10": {
+      "id": "fig-8-2-10",
+      "code": "8.2.10",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/phan-tich-phuong-sai",
+      "srcEn": "/figs/ch08/fig-8-2-10.png",
+      "srcVi": "/figs-vi/ch08/fig-8-2-10.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.2.10 SPSS output for Bonferroni's method, Example 8.2.1.",
+      "captionVi": "Hình 8.2.10 Kết quả SPSS cho phương pháp Bonferroni, Ví dụ 8.2.1."
+    },
+    "8.3.1": {
+      "id": "fig-8-3-1",
+      "code": "8.3.1",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/phan-tich-phuong-sai",
+      "srcEn": "/figs/ch08/fig-8-3-1.png",
+      "srcVi": "/figs-vi/ch08/fig-8-3-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.3.1 MINITAB worksheet for Example 8.3.1.",
+      "captionVi": "Hình 8.3.1 Bảng tính MINITAB cho Ví dụ 8.3.1."
+    },
+    "9.6.1": {
+      "id": "fig-9-6-1",
+      "code": "9.6.1",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/he-so-tuong-quan",
+      "srcEn": "/figs/ch09/fig-9-6-1.png",
+      "srcVi": "/figs-vi/ch09/fig-9-6-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.6.1 A bivariate normal distribution: (a) the joint surface; (b) normally distributed Y given X; (c) normally distributed X given Y.",
+      "captionVi": "Hình 9.6.1 Phân phối chuẩn hai biến: (a) mặt phân phối đồng thời; (b) Y phân phối chuẩn khi X cho trước; (c) X phân phối chuẩn khi Y cho trước."
+    },
+    "9.2.1": {
+      "id": "fig-9-2-1",
+      "code": "9.2.1",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "srcEn": "/figs/ch09/fig-9-2-1.png",
+      "srcVi": "/figs-vi/ch09/fig-9-2-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.2.1 Representation of the simple linear regression model.",
+      "captionVi": "Hình 9.2.1 Minh họa mô hình hồi quy tuyến tính đơn."
+    },
+    "9.3.1": {
+      "id": "fig-9-3-1",
+      "code": "9.3.1",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "srcEn": "/figs/ch09/fig-9-3-1.png",
+      "srcVi": "/figs-vi/ch09/fig-9-3-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.3.1 Scatter diagram of data in Table 9.3.1 (waist circumference vs. deep abdominal AT).",
+      "captionVi": "Hình 9.3.1 Biểu đồ phân tán dữ liệu Bảng 9.3.1 (vòng eo so với mô mỡ bụng sâu AT)."
+    },
+    "9.3.3": {
+      "id": "fig-9-3-3",
+      "code": "9.3.3",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "srcEn": "/figs/ch09/fig-9-3-3.png",
+      "srcVi": "/figs-vi/ch09/fig-9-3-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.3.3 Original data and least-squares line for Example 9.3.1.",
+      "captionVi": "Hình 9.3.3 Dữ liệu gốc và đường bình phương tối thiểu của Ví dụ 9.3.1."
+    },
+    "9.4.1": {
+      "id": "fig-9-4-1",
+      "code": "9.4.1",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "srcEn": "/figs/ch09/fig-9-4-1.png",
+      "srcVi": "/figs-vi/ch09/fig-9-4-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.4.1 Population conditions that may prevent rejection of $H_0: \\beta_1 = 0$: (a) weak linear relationship; (b) curvilinear relationship.",
+      "captionVi": "Hình 9.4.1 Các tình huống quần thể có thể khiến không bác bỏ $H_0: \\beta_1 = 0$: (a) liên hệ tuyến tính yếu; (b) liên hệ đường cong."
+    },
+    "9.4.2": {
+      "id": "fig-9-4-2",
+      "code": "9.4.2",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "srcEn": "/figs/ch09/fig-9-4-2.png",
+      "srcVi": "/figs-vi/ch09/fig-9-4-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.4.2 Population conditions that may cause rejection of $H_0: \\beta_1 = 0$: (a) useful linear relationship; (b) good linear fit improvable by a curve.",
+      "captionVi": "Hình 9.4.2 Các tình huống quần thể có thể dẫn tới bác bỏ $H_0: \\beta_1 = 0$: (a) liên hệ tuyến tính hữu ích; (b) khớp tuyến tính tốt nhưng đường cong còn tốt hơn."
+    },
+    "9.4.3": {
+      "id": "fig-9-4-3",
+      "code": "9.4.3",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "srcEn": "/figs/ch09/fig-9-4-3.png",
+      "srcVi": "/figs-vi/ch09/fig-9-4-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.4.3 Scatter diagram, sample regression line, and $\\bar{y}$ line for Example 9.3.1.",
+      "captionVi": "Hình 9.4.3 Biểu đồ phân tán, đường hồi quy mẫu và đường $\\bar{y}$ của Ví dụ 9.3.1."
+    },
+    "9.4.4": {
+      "id": "fig-9-4-4",
+      "code": "9.4.4",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "srcEn": "/figs/ch09/fig-9-4-4.png",
+      "srcVi": "/figs-vi/ch09/fig-9-4-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.4.4 Total, explained, and unexplained deviations for a selected Y value.",
+      "captionVi": "Hình 9.4.4 Độ lệch toàn phần, độ lệch được giải thích và độ lệch chưa được giải thích cho một giá trị Y chọn trước."
+    },
+    "9.4.5": {
+      "id": "fig-9-4-5",
+      "code": "9.4.5",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "srcEn": "/figs/ch09/fig-9-4-5.png",
+      "srcVi": "/figs-vi/ch09/fig-9-4-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.4.5 $r^2$ as a measure of closeness-of-fit of the sample regression line.",
+      "captionVi": "Hình 9.4.5 $r^2$ như một thước đo độ khít của đường hồi quy mẫu."
+    },
+    "9.4.6": {
+      "id": "fig-9-4-6",
+      "code": "9.4.6",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "srcEn": "/figs/ch09/fig-9-4-6.png",
+      "srcVi": "/figs-vi/ch09/fig-9-4-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.4.6 (a) Direct, (b) inverse, and (c) no linear relationship between X and Y.",
+      "captionVi": "Hình 9.4.6 Liên hệ tuyến tính (a) thuận, (b) nghịch và (c) không có liên hệ tuyến tính giữa X và Y."
+    },
+    "9.4.7": {
+      "id": "fig-9-4-7",
+      "code": "9.4.7",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "srcEn": "/figs/ch09/fig-9-4-7.png",
+      "srcVi": "/figs-vi/ch09/fig-9-4-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.4.7 Residual plots: (a) random pattern (assumptions met); (b) non-random pattern (linearity violated); (c) funnel pattern (equal variances violated).",
+      "captionVi": "Hình 9.4.7 Biểu đồ phần dư: (a) ngẫu nhiên (thỏa giả định); (b) không ngẫu nhiên (vi phạm tuyến tính); (c) hình phễu (vi phạm phương sai bằng nhau)."
+    },
+    "9.4.8": {
+      "id": "fig-9-4-8",
+      "code": "9.4.8",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "srcEn": "/figs/ch09/fig-9-4-8.png",
+      "srcVi": "/figs-vi/ch09/fig-9-4-8.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.4.8 Residual plot of data from Example 9.3.1.",
+      "captionVi": "Hình 9.4.8 Biểu đồ phần dư của dữ liệu Ví dụ 9.3.1."
+    },
+    "9.5.1": {
+      "id": "fig-9-5-1",
+      "code": "9.5.1",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "srcEn": "/figs/ch09/fig-9-5-1.png",
+      "srcVi": "/figs-vi/ch09/fig-9-5-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.5.1 Simultaneous (a) confidence intervals and (b) prediction intervals for Example 9.3.1.",
+      "captionVi": "Hình 9.5.1 (a) Khoảng tin cậy đồng thời và (b) khoảng dự báo đồng thời cho Ví dụ 9.3.1."
+    },
+    "9.5.2": {
+      "id": "fig-9-5-2",
+      "code": "9.5.2",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "srcEn": "/figs/ch09/fig-9-5-2.png",
+      "srcVi": "/figs-vi/ch09/fig-9-5-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.5.2 Partial SAS printout for the data of Example 9.3.1.",
+      "captionVi": "Hình 9.5.2 Kết quả SAS rút gọn cho dữ liệu Ví dụ 9.3.1."
+    },
+    "10.2.1": {
+      "id": "fig-10-2-1",
+      "code": "10.2.1",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/hoi-quy-boi",
+      "srcEn": "/figs/ch10/fig-10-2-1.png",
+      "srcVi": "/figs-vi/ch10/fig-10-2-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.2.1 Multiple regression plane and scatter of points.",
+      "captionVi": "Hình 10.2.1 Mặt phẳng hồi quy bội và đám mây điểm quan sát."
+    },
+    "10.3.1": {
+      "id": "fig-10-3-1",
+      "code": "10.3.1",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/hoi-quy-boi",
+      "srcEn": "/figs/ch10/fig-10-3-1.png",
+      "srcVi": "/figs-vi/ch10/fig-10-3-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.3.1 SPSS matrix scatter plot of the data in Table 10.3.1 (CDA, age, education level).",
+      "captionVi": "Hình 10.3.1 Ma trận biểu đồ phân tán SPSS của dữ liệu Bảng 10.3.1 (CDA, tuổi, trình độ học vấn)."
+    },
+    "11.4.1": {
+      "id": "fig-11-4-1",
+      "code": "11.4.1",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/hoi-quy-logistic",
+      "srcEn": "/figs/ch11/fig-11-4-1.png",
+      "srcVi": "/figs-vi/ch11/fig-11-4-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.4.1 SAS PROC LOGISTIC output for Table 11.4.2 (Example 11.4.1).",
+      "captionVi": "Hình 11.4.1 Kết quả SAS PROC LOGISTIC cho Bảng 11.4.2 (Ví dụ 11.4.1)."
+    },
+    "11.4.3": {
+      "id": "fig-11-4-3",
+      "code": "11.4.3",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/hoi-quy-logistic",
+      "srcEn": "/figs/ch11/fig-11-4-3.png",
+      "srcVi": "/figs-vi/ch11/fig-11-4-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.4.3 Estimated probabilities of attending rehabilitation by age (Example 11.4.2).",
+      "captionVi": "Hình 11.4.3 Xác suất tham gia phục hồi chức năng ước tính theo tuổi (Ví dụ 11.4.2)."
+    },
+    "11.1.1": {
+      "id": "fig-11-1",
+      "code": "11.1.1",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/hoi-quy-mo-rong",
+      "srcEn": "/figs/ch11/fig-11-1.png",
+      "srcVi": "/figs-vi/ch11/fig-11-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.1.1 Box-and-whisker plots of the raw and log10-transformed THC concentrations (Example 11.1.1).",
+      "captionVi": "Hình 11.1.1 Biểu đồ hộp–râu của nồng độ THC thô và sau biến đổi log10 (Ví dụ 11.1.1)."
+    },
+    "11.2.1": {
+      "id": "fig-11-2-1",
+      "code": "11.2.1",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/hoi-quy-mo-rong",
+      "srcEn": "/figs/ch11/fig-11-2-1.png",
+      "srcVi": "/figs-vi/ch11/fig-11-2-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.2.1 Birth weights versus gestation: smoking (●) and nonsmoking (▲) mothers.",
+      "captionVi": "Hình 11.2.1 Cân nặng lúc sinh theo tuổi thai: mẹ hút thuốc (●) và mẹ không hút thuốc (▲)."
+    },
+    "11.2.3": {
+      "id": "fig-11-2-3",
+      "code": "11.2.3",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/hoi-quy-mo-rong",
+      "srcEn": "/figs/ch11/fig-11-2-3.png",
+      "srcVi": "/figs-vi/ch11/fig-11-2-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.2.3 Scatter with the two fitted parallel regression lines (Example 11.2.1).",
+      "captionVi": "Hình 11.2.3 Đám mây điểm cùng hai đường hồi quy song song đã khớp (Ví dụ 11.2.1)."
+    },
+    "11.2.4": {
+      "id": "fig-11-2-4",
+      "code": "11.2.4",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/hoi-quy-mo-rong",
+      "srcEn": "/figs/ch11/fig-11-2-4.png",
+      "srcVi": "/figs-vi/ch11/fig-11-2-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.2.4 Scatter of effectiveness by age: treatments A, B, C (Example 11.2.3).",
+      "captionVi": "Hình 11.2.4 Đám mây điểm hiệu quả theo tuổi: các liệu pháp A, B, C (Ví dụ 11.2.3)."
+    },
+    "11.2.5": {
+      "id": "fig-11-2-5",
+      "code": "11.2.5",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/hoi-quy-mo-rong",
+      "srcEn": "/figs/ch11/fig-11-2-5.png",
+      "srcVi": "/figs-vi/ch11/fig-11-2-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.2.5 MINITAB printout for the interaction model (Example 11.2.3).",
+      "captionVi": "Hình 11.2.5 Kết quả MINITAB của mô hình có tương tác (Ví dụ 11.2.3)."
+    },
+    "11.3.1": {
+      "id": "fig-11-3-1",
+      "code": "11.3.1",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/hoi-quy-mo-rong",
+      "srcEn": "/figs/ch11/fig-11-3-1.png",
+      "srcVi": "/figs-vi/ch11/fig-11-3-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.3.1 MINITAB stepwise procedure and output (Example 11.3.1).",
+      "captionVi": "Hình 11.3.1 Thủ tục từng bước và kết quả MINITAB (Ví dụ 11.3.1)."
+    },
+    "12.8.1": {
+      "id": "fig-12-8-1",
+      "code": "12.8.1",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/dong-nhat-nguy-co-song-con",
+      "srcEn": "/figs/ch12/fig-12-8-1.png",
+      "srcVi": "/figs-vi/ch12/fig-12-8-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.8.1 Patients entering a study at different times with known (filled circle) and censored (open circle) survival times.",
+      "captionVi": "Hình 12.8.1 Bệnh nhân vào nghiên cứu ở các thời điểm khác nhau với thời gian sống còn đã biết (chấm đặc) và bị kiểm duyệt (vòng tròn rỗng)."
+    },
+    "12.8.2": {
+      "id": "fig-12-8-2",
+      "code": "12.8.2",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/dong-nhat-nguy-co-song-con",
+      "srcEn": "/figs/ch12/fig-12-8-2.png",
+      "srcVi": "/figs-vi/ch12/fig-12-8-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.8.2 Kaplan–Meier survival curves, Example 12.8.1, showing median survival times and 5-year (60-month) survival rates (73% low-grade vs. 7% high-grade).",
+      "captionVi": "Hình 12.8.2 Đường cong sống còn Kaplan–Meier, Ví dụ 12.8.1, thể hiện thời gian sống còn trung vị và tỷ lệ sống còn 5 năm (60 tháng): 73% nhóm độ thấp so với 7% nhóm độ cao."
+    },
+    "12.8.3": {
+      "id": "fig-12-8-3",
+      "code": "12.8.3",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/dong-nhat-nguy-co-song-con",
+      "srcEn": "/figs/ch12/fig-12-8-3.png",
+      "srcVi": "/figs-vi/ch12/fig-12-8-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.8.3 SPSS output for Examples 12.8.1 and 12.8.2 (survival functions, means/medians, log-rank / Breslow / Tarone–Ware comparisons).",
+      "captionVi": "Hình 12.8.3 Kết quả SPSS cho Ví dụ 12.8.1 và 12.8.2 (hàm sống còn, số trung bình/trung vị, các so sánh log-rank / Breslow / Tarone–Ware)."
+    },
+    "12.3.1": {
+      "id": "fig-12-3-1",
+      "code": "12.3.1",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/kiem-dinh-chi-binh-phuong",
+      "srcEn": "/figs/ch12/fig-12-3-1.png",
+      "srcVi": "/figs-vi/ch12/fig-12-3-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.3.1 A normal distribution showing the relative frequency of occurrence of values less than or equal to $x_0$.",
+      "captionVi": "Hình 12.3.1 Phân phối chuẩn thể hiện tần số tương đối của các giá trị nhỏ hơn hoặc bằng $x_0$ (phần diện tích tô đậm)."
+    },
+    "12.3.2": {
+      "id": "fig-12-3-2",
+      "code": "12.3.2",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/kiem-dinh-chi-binh-phuong",
+      "srcEn": "/figs/ch12/fig-12-3-2.png",
+      "srcVi": "/figs-vi/ch12/fig-12-3-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.3.2 MINITAB output for Example 12.3.4 (chi-square goodness-of-fit test against a uniform distribution).",
+      "captionVi": "Hình 12.3.2 Kết quả MINITAB cho Ví dụ 12.3.4 (kiểm định chi-bình phương độ phù hợp với phân phối đều)."
+    },
+    "13.7.1": {
+      "id": "fig-13-7-1",
+      "code": "13.7.1",
+      "chapter": "ch13",
+      "pageUrl": "/ch13/thong-ke-phi-tham-so-tiep",
+      "srcEn": "/figs/ch13/fig-13-7-1.png",
+      "srcVi": "/figs-vi/ch13/fig-13-7-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 13.7.1 $F_S(x)$ and $F_T(x)$ for Example 13.7.1 ($D \\approx .16$ at $x = 81$).",
+      "captionVi": "Hình 13.7.1 $F_S(x)$ và $F_T(x)$ cho Ví dụ 13.7.1 ($D \\approx 0{,}16$ tại $x = 81$)."
+    },
+    "13.7.2": {
+      "id": "fig-13-7-2",
+      "code": "13.7.2",
+      "chapter": "ch13",
+      "pageUrl": "/ch13/thong-ke-phi-tham-so-tiep",
+      "srcEn": "/figs/ch13/fig-13-7-2.png",
+      "srcVi": "/figs-vi/ch13/fig-13-7-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 13.7.2 StatXact output for Example 13.7.1 (observed $D = .156$, exact two-sided $p = .3447$).",
+      "captionVi": "Hình 13.7.2 Kết quả StatXact cho Ví dụ 13.7.1 ($D$ quan sát $= 0{,}156$; $p$ chính xác hai phía $= 0{,}3447$)."
+    },
+    "13.7.3": {
+      "id": "fig-13-7-3",
+      "code": "13.7.3",
+      "chapter": "ch13",
+      "pageUrl": "/ch13/thong-ke-phi-tham-so-tiep",
+      "srcEn": "/figs/ch13/fig-13-7-3.png",
+      "srcVi": "/figs-vi/ch13/fig-13-7-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 13.7.3 Correct calculation of $D$ on fictitious data (correct $D = \\lvert .5 - .2 \\rvert = .3$).",
+      "captionVi": "Hình 13.7.3 Cách tính đúng $D$ trên số liệu giả định ($D$ đúng $= \\lvert 0{,}5 - 0{,}2 \\rvert = 0{,}3$)."
+    },
+    "13.5.1": {
+      "id": "fig-13-5-1",
+      "code": "13.5.1",
+      "chapter": "ch13",
+      "pageUrl": "/ch13/thong-ke-phi-tham-so",
+      "srcEn": "/figs/ch13/fig-13-5-1.png",
+      "srcVi": "/figs-vi/ch13/fig-13-5-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 13.5.1 MINITAB procedure and output for Example 13.5.1 (Mood median test: chi-square = 2.33, df = 1, p = .127; overall median 33.5).",
+      "captionVi": "Hình 13.5.1 Quy trình và kết quả MINITAB cho Ví dụ 13.5.1 (kiểm định trung vị Mood: chi-bình phương = 2,33; df = 1; p = 0,127; trung vị chung 33,5)."
+    },
+    "13.6.1": {
+      "id": "fig-13-6-1",
+      "code": "13.6.1",
+      "chapter": "ch13",
+      "pageUrl": "/ch13/thong-ke-phi-tham-so",
+      "srcEn": "/figs/ch13/fig-13-6-1.png",
+      "srcVi": "/figs-vi/ch13/fig-13-6-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 13.6.1 Mann-Whitney test rejection regions for the three sets of hypotheses (one-sided lower, one-sided upper, two-sided).",
+      "captionVi": "Hình 13.6.1 Miền bác bỏ của kiểm định Mann-Whitney cho ba bộ giả thuyết (một phía dưới, một phía trên, hai phía)."
+    }
+  },
+  "byId": {
+    "fig-2-4-1": {
+      "id": "fig-2-4-1",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/do-luong-mo-ta",
+      "figCodes": [
+        "2.4.1"
+      ],
+      "srcEn": "/figs/ch02/fig-2-4-1.png",
+      "srcVi": "/figs-vi/ch02/fig-2-4-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.4.1 Three histograms illustrating skewness.",
+      "captionVi": "Hình 2.4.1 Ba histogram minh họa độ lệch.",
+      "sha256En": "c03ecb26adef6904e5eba1cb5756c41f72cc401a5f6193b49c2387aae2f9c80f",
+      "sha256Vi": "c03ecb26adef6904e5eba1cb5756c41f72cc401a5f6193b49c2387aae2f9c80f"
+    },
+    "fig-2-5-1": {
+      "id": "fig-2-5-1",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/do-luong-mo-ta",
+      "figCodes": [
+        "2.5.1"
+      ],
+      "srcEn": "/figs/ch02/fig-2-5-1.png",
+      "srcVi": "/figs-vi/ch02/fig-2-5-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.5.1 Two frequency distributions with equal means but different amounts of dispersion.",
+      "captionVi": "Hình 2.5.1 Hai phân phối cùng trung bình nhưng độ phân tán khác nhau.",
+      "sha256En": "6062286a871bb09d8cdd2ce2e559334d4aebfec689c8ebfbc793682ecbfad4c3",
+      "sha256Vi": "6062286a871bb09d8cdd2ce2e559334d4aebfec689c8ebfbc793682ecbfad4c3"
+    },
+    "fig-2-5-4": {
+      "id": "fig-2-5-4",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/do-luong-mo-ta",
+      "figCodes": [
+        "2.5.4"
+      ],
+      "srcEn": "/figs/ch02/fig-2-5-4.png",
+      "srcVi": "/figs-vi/ch02/fig-2-5-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.5.4 Three histograms representing kurtosis.",
+      "captionVi": "Hình 2.5.4 Ba histogram minh họa độ nhọn.",
+      "sha256En": "973d341f53246c7dcd9991493912cecf4c7333627144efbbf372539f15be2d3c",
+      "sha256Vi": "973d341f53246c7dcd9991493912cecf4c7333627144efbbf372539f15be2d3c"
+    },
+    "fig-2-5-5": {
+      "id": "fig-2-5-5",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/do-luong-mo-ta",
+      "figCodes": [
+        "2.5.5"
+      ],
+      "srcEn": "/figs/ch02/fig-2-5-5.png",
+      "srcVi": "/figs-vi/ch02/fig-2-5-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.5.5 Box-and-whisker plot for Example 2.5.5.",
+      "captionVi": "Hình 2.5.5 Biểu đồ hộp–râu cho Ví dụ 2.5.5.",
+      "sha256En": "5448b2775b6d12e9b09c4e603d04ae29abdbc7f4c8b3099434e596794786cfbc",
+      "sha256Vi": "5448b2775b6d12e9b09c4e603d04ae29abdbc7f4c8b3099434e596794786cfbc"
+    },
+    "fig-2-5-6": {
+      "id": "fig-2-5-6",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/do-luong-mo-ta",
+      "figCodes": [
+        "2.5.6"
+      ],
+      "srcEn": "/figs/ch02/fig-2-5-6.png",
+      "srcVi": "/figs-vi/ch02/fig-2-5-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.5.6 Box-and-whisker plot constructed by MINITAB (left) and by NCSS (right) from the data of Table 2.5.1.",
+      "captionVi": "Hình 2.5.6 Biểu đồ hộp–râu vẽ bằng MINITAB (trái) và NCSS (phải) từ dữ liệu Bảng 2.5.1.",
+      "sha256En": "c1a46594c7a7a00d259115c8e22d554c34c91312d8708eae96e99e775fe3500d",
+      "sha256Vi": "c1a46594c7a7a00d259115c8e22d554c34c91312d8708eae96e99e775fe3500d"
+    },
+    "fig-2-2-1": {
+      "id": "fig-2-2-1",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/mo-dau-thong-ke-mo-ta",
+      "figCodes": [
+        "2.2.1"
+      ],
+      "srcEn": "/figs/ch02/fig-2-2-1.png",
+      "srcVi": "/figs-vi/ch02/fig-2-2-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.2.1 MINITAB dialog box for Example 2.2.1.",
+      "captionVi": "Hình 2.2.1 Hộp thoại MINITAB dùng trong Ví dụ 2.2.1.",
+      "sha256En": "81018f5bfec842479185714e93d5525d526acdb86d40a7679e612671df2632e0",
+      "sha256Vi": "81018f5bfec842479185714e93d5525d526acdb86d40a7679e612671df2632e0"
+    },
+    "fig-2-3-2": {
+      "id": "fig-2-3-2",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/mo-dau-thong-ke-mo-ta",
+      "figCodes": [
+        "2.3.2"
+      ],
+      "srcEn": "/figs/ch02/fig-2-3-2.png",
+      "srcVi": "/figs-vi/ch02/fig-2-3-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.3.2 Histogram of ages of 189 subjects from Table 2.3.1.",
+      "captionVi": "Hình 2.3.2 Histogram tuổi của 189 đối tượng trong Bảng 2.3.1.",
+      "sha256En": "aabedeb6df074ef6c23fde03ee516376f17ae8ef67d85b44323294c5eef2601e",
+      "sha256Vi": "aabedeb6df074ef6c23fde03ee516376f17ae8ef67d85b44323294c5eef2601e"
+    },
+    "fig-2-3-4": {
+      "id": "fig-2-3-4",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/mo-dau-thong-ke-mo-ta",
+      "figCodes": [
+        "2.3.4"
+      ],
+      "srcEn": "/figs/ch02/fig-2-3-4.png",
+      "srcVi": "/figs-vi/ch02/fig-2-3-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.3.4 Frequency polygon for the ages of 189 subjects shown in Table 2.2.1.",
+      "captionVi": "Hình 2.3.4 Đa giác tần số tuổi của 189 đối tượng trong Bảng 2.2.1.",
+      "sha256En": "9570bc14d83c822e0c5d16088bacff1dad0497da581127e08986d47c6732baa8",
+      "sha256Vi": "9570bc14d83c822e0c5d16088bacff1dad0497da581127e08986d47c6732baa8"
+    },
+    "fig-2-3-5": {
+      "id": "fig-2-3-5",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/mo-dau-thong-ke-mo-ta",
+      "figCodes": [
+        "2.3.5"
+      ],
+      "srcEn": "/figs/ch02/fig-2-3-5.png",
+      "srcVi": "/figs-vi/ch02/fig-2-3-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.3.5 Histogram and frequency polygon for the ages of 189 subjects shown in Table 2.2.1.",
+      "captionVi": "Hình 2.3.5 Histogram kết hợp đa giác tần số tuổi của 189 đối tượng trong Bảng 2.2.1.",
+      "sha256En": "e6e4ec0281a9840662f43f4184f91ecf85327125c31db85b6dd86f44e305755a",
+      "sha256Vi": "e6e4ec0281a9840662f43f4184f91ecf85327125c31db85b6dd86f44e305755a"
+    },
+    "fig-2-3-7": {
+      "id": "fig-2-3-7",
+      "chapter": "ch02",
+      "pageUrl": "/ch02/mo-dau-thong-ke-mo-ta",
+      "figCodes": [
+        "2.3.7",
+        "2.3.8"
+      ],
+      "srcEn": "/figs/ch02/fig-2-3-7.png",
+      "srcVi": "/figs-vi/ch02/fig-2-3-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 2.3.7 Stem-and-leaf display prepared by MINITAB from the data on subjects' ages shown in Table 2.2.1.",
+      "captionVi": "Hình 2.3.7 Biểu đồ thân–lá do MINITAB vẽ từ dữ liệu tuổi trong Bảng 2.2.1 (Hình 2.3.8 dùng khoảng lớp 5).",
+      "sha256En": "7183d08b6accce74ff69bc125de68a153e451bda970e57957d04f8db7fe010d6",
+      "sha256Vi": "7183d08b6accce74ff69bc125de68a153e451bda970e57957d04f8db7fe010d6"
+    },
+    "fig-4-1": {
+      "id": "fig-4-1",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "figCodes": [
+        "4.1"
+      ],
+      "srcEn": "/figs/ch04/fig-4-1.png",
+      "srcVi": "/figs-vi/ch04/fig-4-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.1 Graphical representation of the probability distribution in Table 4.2.2.",
+      "captionVi": "Hình 4.1 Biểu diễn bằng đồ thị phân phối xác suất ở Bảng 4.2.2.",
+      "sha256En": "59849190065eaaa62bb0bdfa042d79a532b26458c439315abc6ac3f749a69611",
+      "sha256Vi": "59849190065eaaa62bb0bdfa042d79a532b26458c439315abc6ac3f749a69611"
+    },
+    "fig-4-2": {
+      "id": "fig-4-2",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "figCodes": [
+        "4.2"
+      ],
+      "srcEn": "/figs/ch04/fig-4-2.png",
+      "srcVi": "/figs-vi/ch04/fig-4-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.2 Cumulative probability distribution (ogive) of Example 4.2.1.",
+      "captionVi": "Hình 4.2 Phân phối xác suất tích lũy (ogive) của Ví dụ 4.2.1.",
+      "sha256En": "804c9f2510088507bd5cd4f00706b29a9b774e304bc3a43b7a077cbcc89a7f44",
+      "sha256Vi": "804c9f2510088507bd5cd4f00706b29a9b774e304bc3a43b7a077cbcc89a7f44"
+    },
+    "fig-4-3": {
+      "id": "fig-4-3",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "figCodes": [
+        "4.3"
+      ],
+      "srcEn": "/figs/ch04/fig-4-3.png",
+      "srcVi": "/figs-vi/ch04/fig-4-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.3 Schematic representation of solutions to Example 4.3.4 (relevant numbers of successes and failures circled).",
+      "captionVi": "Hình 4.3 Sơ đồ lời giải Ví dụ 4.3.4 (khoanh tròn số thành công và thất bại liên quan).",
+      "sha256En": "e10c1b1199a90e260d80b669e9d4ab2ed230718e73e6ed2b85abf30b6361e6f7",
+      "sha256Vi": "e10c1b1199a90e260d80b669e9d4ab2ed230718e73e6ed2b85abf30b6361e6f7"
+    },
+    "fig-4-4": {
+      "id": "fig-4-4",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "figCodes": [
+        "4.4"
+      ],
+      "srcEn": "/figs/ch04/fig-4-4.png",
+      "srcVi": "/figs-vi/ch04/fig-4-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.4 Excel calculation of individual binomial probabilities (book Fig. 4.3.2).",
+      "captionVi": "Hình 4.4 Tính xác suất nhị thức đơn bằng Excel (Hình 4.3.2 trong sách).",
+      "sha256En": "5d455f7c20a083d72235e30004e9aa24a7f4ec0c1eaa612106eae58a6fd3bfad",
+      "sha256Vi": "5d455f7c20a083d72235e30004e9aa24a7f4ec0c1eaa612106eae58a6fd3bfad"
+    },
+    "fig-4-5": {
+      "id": "fig-4-5",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "figCodes": [
+        "4.5"
+      ],
+      "srcEn": "/figs/ch04/fig-4-5.png",
+      "srcVi": "/figs-vi/ch04/fig-4-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.5 Histogram from many values with small class intervals.",
+      "captionVi": "Hình 4.5 Histogram từ nhiều giá trị với khoảng lớp nhỏ.",
+      "sha256En": "0e73cfe016c0df391a37ad862c0670bec208c093747797c0a81594cdabee8f48",
+      "sha256Vi": "0e73cfe016c0df391a37ad862c0670bec208c093747797c0a81594cdabee8f48"
+    },
+    "fig-4-6": {
+      "id": "fig-4-6",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "figCodes": [
+        "4.6"
+      ],
+      "srcEn": "/figs/ch04/fig-4-6.png",
+      "srcVi": "/figs-vi/ch04/fig-4-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.6 Graphical representation of a continuous distribution.",
+      "captionVi": "Hình 4.6 Biểu diễn bằng đồ thị một phân phối liên tục.",
+      "sha256En": "473099a84d2f4ece57c77a5d866fe335579c5c86e696775dd83689c7f7947ba7",
+      "sha256Vi": "473099a84d2f4ece57c77a5d866fe335579c5c86e696775dd83689c7f7947ba7"
+    },
+    "fig-4-7": {
+      "id": "fig-4-7",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "figCodes": [
+        "4.7"
+      ],
+      "srcEn": "/figs/ch04/fig-4-7.png",
+      "srcVi": "/figs-vi/ch04/fig-4-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.7 Area between a and b under a continuous distribution.",
+      "captionVi": "Hình 4.7 Diện tích giữa a và b dưới phân phối liên tục.",
+      "sha256En": "40b1519caafecab8efc35f9e964659d65052066f31c74956c3bec6e8f5467bdc",
+      "sha256Vi": "40b1519caafecab8efc35f9e964659d65052066f31c74956c3bec6e8f5467bdc"
+    },
+    "fig-4-8": {
+      "id": "fig-4-8",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "figCodes": [
+        "4.8"
+      ],
+      "srcEn": "/figs/ch04/fig-4-8.png",
+      "srcVi": "/figs-vi/ch04/fig-4-8.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.8 Graph of a normal distribution.",
+      "captionVi": "Hình 4.8 Đồ thị một phân phối chuẩn.",
+      "sha256En": "dcb469f644de853aeff54b1ced99a35daae289330adfea34d1ca0dee96d91c1a",
+      "sha256Vi": "dcb469f644de853aeff54b1ced99a35daae289330adfea34d1ca0dee96d91c1a"
+    },
+    "fig-4-9": {
+      "id": "fig-4-9",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "figCodes": [
+        "4.9"
+      ],
+      "srcEn": "/figs/ch04/fig-4-9.png",
+      "srcVi": "/figs-vi/ch04/fig-4-9.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.9 Subdivision of the area under the normal curve (approximate).",
+      "captionVi": "Hình 4.9 Chia diện tích dưới đường cong chuẩn (xấp xỉ).",
+      "sha256En": "2b04f3344baa6d67b42541c08ff2f89589e848fdc488c9fb6456a298568bd50f",
+      "sha256Vi": "2b04f3344baa6d67b42541c08ff2f89589e848fdc488c9fb6456a298568bd50f"
+    },
+    "fig-4-10": {
+      "id": "fig-4-10",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "figCodes": [
+        "4.10"
+      ],
+      "srcEn": "/figs/ch04/fig-4-10.png",
+      "srcVi": "/figs-vi/ch04/fig-4-10.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.10 Three normal distributions with different means, same variability.",
+      "captionVi": "Hình 4.10 Ba phân phối chuẩn khác trung bình, cùng độ biến thiên.",
+      "sha256En": "df0eeb6e49aa137e6eaf467ecbcaf67a36615edc1b603679805093899b568f93",
+      "sha256Vi": "df0eeb6e49aa137e6eaf467ecbcaf67a36615edc1b603679805093899b568f93"
+    },
+    "fig-4-11": {
+      "id": "fig-4-11",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "figCodes": [
+        "4.11"
+      ],
+      "srcEn": "/figs/ch04/fig-4-11.png",
+      "srcVi": "/figs-vi/ch04/fig-4-11.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.11 Three normal distributions with different standard deviations, same mean.",
+      "captionVi": "Hình 4.11 Ba phân phối chuẩn khác độ lệch chuẩn, cùng trung bình.",
+      "sha256En": "3409494af7875b2b38adc837473562b6d5469157dfa23efc8152731d9df0bfc9",
+      "sha256Vi": "3409494af7875b2b38adc837473562b6d5469157dfa23efc8152731d9df0bfc9"
+    },
+    "fig-4-12": {
+      "id": "fig-4-12",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "figCodes": [
+        "4.12"
+      ],
+      "srcEn": "/figs/ch04/fig-4-12.png",
+      "srcVi": "/figs-vi/ch04/fig-4-12.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.12 The standard normal distribution.",
+      "captionVi": "Hình 4.12 Phân phối chuẩn tắc.",
+      "sha256En": "94571ec8a62107ab6d95a42883cf3e5d7ede725a2307a7c7d89776c3dcbd2e00",
+      "sha256Vi": "94571ec8a62107ab6d95a42883cf3e5d7ede725a2307a7c7d89776c3dcbd2e00"
+    },
+    "fig-4-13": {
+      "id": "fig-4-13",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "figCodes": [
+        "4.13"
+      ],
+      "srcEn": "/figs/ch04/fig-4-13.png",
+      "srcVi": "/figs-vi/ch04/fig-4-13.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.13 Area given by Appendix Table D.",
+      "captionVi": "Hình 4.13 Diện tích mà Bảng D phụ lục cho.",
+      "sha256En": "1499952e05a70ad4af23537d95d66555c24ddb154564540d7b03d33be6f081e9",
+      "sha256Vi": "1499952e05a70ad4af23537d95d66555c24ddb154564540d7b03d33be6f081e9"
+    },
+    "fig-4-14": {
+      "id": "fig-4-14",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "figCodes": [
+        "4.14"
+      ],
+      "srcEn": "/figs/ch04/fig-4-14.png",
+      "srcVi": "/figs-vi/ch04/fig-4-14.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.14 Area between $-\\infty$ and $z = 2$.",
+      "captionVi": "Hình 4.14 Diện tích giữa $-\\infty$ và $z = 2$.",
+      "sha256En": "4c568f88edf342d404f66e6aadc7ae6ad1c146cc74450c4db54f16b9e1223959",
+      "sha256Vi": "4c568f88edf342d404f66e6aadc7ae6ad1c146cc74450c4db54f16b9e1223959"
+    },
+    "fig-4-15": {
+      "id": "fig-4-15",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "figCodes": [
+        "4.15"
+      ],
+      "srcEn": "/figs/ch04/fig-4-15.png",
+      "srcVi": "/figs-vi/ch04/fig-4-15.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.15 Standard normal curve showing $P(-2.55 < z < 2.55)$.",
+      "captionVi": "Hình 4.15 Đường cong chuẩn tắc với $P(-2{,}55 < z < 2{,}55)$.",
+      "sha256En": "7ebf22bf16671494b8d2c5a2b9985749f047714c3e50f95f2dddebbb7f917036",
+      "sha256Vi": "7ebf22bf16671494b8d2c5a2b9985749f047714c3e50f95f2dddebbb7f917036"
+    },
+    "fig-4-16": {
+      "id": "fig-4-16",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "figCodes": [
+        "4.16"
+      ],
+      "srcEn": "/figs/ch04/fig-4-16.png",
+      "srcVi": "/figs-vi/ch04/fig-4-16.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.16 Proportion of $z$ values between $-2.74$ and $1.53$.",
+      "captionVi": "Hình 4.16 Tỷ lệ giá trị $z$ giữa $-2{,}74$ và $1{,}53$.",
+      "sha256En": "6755f4fe2b37a343a90b2fd368ff9f515a80ba90eb95917371b1db0a029b6974",
+      "sha256Vi": "6755f4fe2b37a343a90b2fd368ff9f515a80ba90eb95917371b1db0a029b6974"
+    },
+    "fig-4-17": {
+      "id": "fig-4-17",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "figCodes": [
+        "4.17"
+      ],
+      "srcEn": "/figs/ch04/fig-4-17.png",
+      "srcVi": "/figs-vi/ch04/fig-4-17.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.17 Standard normal distribution showing $P(z \\ge 2.71)$.",
+      "captionVi": "Hình 4.17 Phân phối chuẩn tắc với $P(z \\ge 2{,}71)$.",
+      "sha256En": "ac6f3a016ca009153a3850edbd1e12091d24aceb72bf29646948274b74ce57d6",
+      "sha256Vi": "ac6f3a016ca009153a3850edbd1e12091d24aceb72bf29646948274b74ce57d6"
+    },
+    "fig-4-18": {
+      "id": "fig-4-18",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "figCodes": [
+        "4.18"
+      ],
+      "srcEn": "/figs/ch04/fig-4-18.png",
+      "srcVi": "/figs-vi/ch04/fig-4-18.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.18 Standard normal curve showing $P(.84 \\le z \\le 2.45)$.",
+      "captionVi": "Hình 4.18 Đường cong chuẩn tắc với $P(0{,}84 \\le z \\le 2{,}45)$.",
+      "sha256En": "f8a67e420ea2aa08c159bddf2ed1475a5f4b08767c05d8c8750a8c5971fc6bd3",
+      "sha256Vi": "f8a67e420ea2aa08c159bddf2ed1475a5f4b08767c05d8c8750a8c5971fc6bd3"
+    },
+    "fig-4-19": {
+      "id": "fig-4-19",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "figCodes": [
+        "4.19"
+      ],
+      "srcEn": "/figs/ch04/fig-4-19.png",
+      "srcVi": "/figs-vi/ch04/fig-4-19.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.19 Normal distribution of children's upright time (Example 4.7.1).",
+      "captionVi": "Hình 4.19 Phân phối chuẩn thời gian đứng của trẻ (Ví dụ 4.7.1).",
+      "sha256En": "51788943d282c89ea0e3e7be349efc74c6f8eb168057e30d09515d524219eb56",
+      "sha256Vi": "51788943d282c89ea0e3e7be349efc74c6f8eb168057e30d09515d524219eb56"
+    },
+    "fig-4-20": {
+      "id": "fig-4-20",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "figCodes": [
+        "4.20"
+      ],
+      "srcEn": "/figs/ch04/fig-4-20.png",
+      "srcVi": "/figs-vi/ch04/fig-4-20.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.20 The $x$ distribution and the corresponding standard normal ($z$) distribution.",
+      "captionVi": "Hình 4.20 Phân phối $x$ và phân phối chuẩn tắc ($z$) tương ứng.",
+      "sha256En": "c9bb9deb4ad6cd382b61d0d36a5715ef2e7929c1d63ad7e6fdb77990a3f1a89a",
+      "sha256Vi": "c9bb9deb4ad6cd382b61d0d36a5715ef2e7929c1d63ad7e6fdb77990a3f1a89a"
+    },
+    "fig-4-21": {
+      "id": "fig-4-21",
+      "chapter": "ch04",
+      "pageUrl": "/ch04/phan-phoi-xac-suat",
+      "figCodes": [
+        "4.21"
+      ],
+      "srcEn": "/figs/ch04/fig-4-21.png",
+      "srcVi": "/figs-vi/ch04/fig-4-21.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 4.21 Distribution of ammonia concentration and the corresponding $z$ distribution (Example 4.7.2).",
+      "captionVi": "Hình 4.21 Phân phối nồng độ amoniac và phân phối $z$ tương ứng (Ví dụ 4.7.2).",
+      "sha256En": "769989495924adfca7a9d74ae247162aa2fdec7835e0168380ad46e87bc9aa69",
+      "sha256Vi": "769989495924adfca7a9d74ae247162aa2fdec7835e0168380ad46e87bc9aa69"
+    },
+    "fig-5-3-1": {
+      "id": "fig-5-3-1",
+      "chapter": "ch05",
+      "pageUrl": "/ch05/phan-phoi-mau",
+      "figCodes": [
+        "5.3.1"
+      ],
+      "srcEn": "/figs/ch05/fig-5-3-1.png",
+      "srcVi": "/figs-vi/ch05/fig-5-3-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 5.3.1 Distribution of the population and sampling distribution of $\\bar{x}$ (Example 5.3.1).",
+      "captionVi": "Hình 5.3.1 Phân phối của quần thể và phân phối chọn mẫu của $\\bar{x}$ (Ví dụ 5.3.1).",
+      "sha256En": "b8905f697e59d3c760e1fe56628e9067f8c145d578e5d2c46525fa0594e8cba5",
+      "sha256Vi": "b8905f697e59d3c760e1fe56628e9067f8c145d578e5d2c46525fa0594e8cba5"
+    },
+    "fig-5-3-2": {
+      "id": "fig-5-3-2",
+      "chapter": "ch05",
+      "pageUrl": "/ch05/phan-phoi-mau",
+      "figCodes": [
+        "5.3.2"
+      ],
+      "srcEn": "/figs/ch05/fig-5-3-2.png",
+      "srcVi": "/figs-vi/ch05/fig-5-3-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 5.3.2 Population distribution, sampling distribution of $\\bar{x}$ ($n = 10$), and standard normal distribution (Example 5.3.2).",
+      "captionVi": "Hình 5.3.2 Phân phối quần thể, phân phối chọn mẫu của $\\bar{x}$ ($n = 10$) và phân phối chuẩn tắc (Ví dụ 5.3.2).",
+      "sha256En": "8c1cd1d1a480350fe63e8365803f3944f6269b72ab22d26ecdf98fbaad675bee",
+      "sha256Vi": "8c1cd1d1a480350fe63e8365803f3944f6269b72ab22d26ecdf98fbaad675bee"
+    },
+    "fig-5-4-1": {
+      "id": "fig-5-4-1",
+      "chapter": "ch05",
+      "pageUrl": "/ch05/phan-phoi-mau",
+      "figCodes": [
+        "5.4.1"
+      ],
+      "srcEn": "/figs/ch05/fig-5-4-1.png",
+      "srcVi": "/figs-vi/ch05/fig-5-4-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 5.4.1 Sampling distribution of $\\bar{x}_1 - \\bar{x}_2$ when there is no difference between population means (Example 5.4.1).",
+      "captionVi": "Hình 5.4.1 Phân phối chọn mẫu của $\\bar{x}_1 - \\bar{x}_2$ khi hai quần thể không khác biệt (Ví dụ 5.4.1).",
+      "sha256En": "5626caa91731ab7e1944fc6d33f8b428f00cef6cadaf1c94e92e09ebc360a593",
+      "sha256Vi": "5626caa91731ab7e1944fc6d33f8b428f00cef6cadaf1c94e92e09ebc360a593"
+    },
+    "fig-5-4-2": {
+      "id": "fig-5-4-2",
+      "chapter": "ch05",
+      "pageUrl": "/ch05/phan-phoi-mau",
+      "figCodes": [
+        "5.4.2"
+      ],
+      "srcEn": "/figs/ch05/fig-5-4-2.png",
+      "srcVi": "/figs-vi/ch05/fig-5-4-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 5.4.2 Sampling distribution of $\\bar{x}_1 - \\bar{x}_2$ and the corresponding standard normal distribution (home-visit example).",
+      "captionVi": "Hình 5.4.2 Phân phối chọn mẫu của $\\bar{x}_1 - \\bar{x}_2$ và phân phối chuẩn tắc tương ứng (ví dụ thăm nhà).",
+      "sha256En": "7e8638a9d1d388cace618dbeb33eed85acc6d423c5a887406b8c3c47f80a6ac4",
+      "sha256Vi": "7e8638a9d1d388cace618dbeb33eed85acc6d423c5a887406b8c3c47f80a6ac4"
+    },
+    "fig-6-2-1": {
+      "id": "fig-6-2-1",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/uoc-luong",
+      "figCodes": [
+        "6.2.1"
+      ],
+      "srcEn": "/figs/ch06/fig-6-2-1.png",
+      "srcVi": "/figs-vi/ch06/fig-6-2-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.2.1 The 95 percent confidence interval for $\\mu$.",
+      "captionVi": "Hình 6.2.1 Khoảng tin cậy 95% cho $\\mu$.",
+      "sha256En": "cbebd3d588dd149917282b5db72959c206e88d34498449015524454cd1ebebfd",
+      "sha256Vi": "cbebd3d588dd149917282b5db72959c206e88d34498449015524454cd1ebebfd"
+    },
+    "fig-6-3-1": {
+      "id": "fig-6-3-1",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/uoc-luong",
+      "figCodes": [
+        "6.3.1"
+      ],
+      "srcEn": "/figs/ch06/fig-6-3-1.png",
+      "srcVi": "/figs-vi/ch06/fig-6-3-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.3.1 The *t* distribution for different degrees-of-freedom values.",
+      "captionVi": "Hình 6.3.1 Phân phối *t* với các giá trị bậc tự do khác nhau.",
+      "sha256En": "b93986b944cae789e9f6575c59400073725346aca881b37ec541938e8feb90bf",
+      "sha256Vi": "b93986b944cae789e9f6575c59400073725346aca881b37ec541938e8feb90bf"
+    },
+    "fig-6-3-2": {
+      "id": "fig-6-3-2",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/uoc-luong",
+      "figCodes": [
+        "6.3.2"
+      ],
+      "srcEn": "/figs/ch06/fig-6-3-2.png",
+      "srcVi": "/figs-vi/ch06/fig-6-3-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.3.2 Comparison of normal distribution and *t* distribution.",
+      "captionVi": "Hình 6.3.2 So sánh phân phối chuẩn và phân phối *t*.",
+      "sha256En": "ffa621012c0418455a6140ac1e9bd9b78bd7c9c7d1514307014ffb48c95ec5fd",
+      "sha256Vi": "ffa621012c0418455a6140ac1e9bd9b78bd7c9c7d1514307014ffb48c95ec5fd"
+    },
+    "fig-6-3-3": {
+      "id": "fig-6-3-3",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/uoc-luong",
+      "figCodes": [
+        "6.3.3"
+      ],
+      "srcEn": "/figs/ch06/fig-6-3-3.png",
+      "srcVi": "/figs-vi/ch06/fig-6-3-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.3.3 Flowchart for use in deciding between *z* and *t* when making inferences about population means. (*Use a nonparametric procedure. See Chapter 13.)",
+      "captionVi": "Hình 6.3.3 Lưu đồ quyết định dùng *z* hay *t* khi suy luận về trung bình quần thể. (*Dùng thủ tục phi tham số. Xem Chương 13.)",
+      "sha256En": "ba8141c79bbb9b52ee1ee7e16e9d75acd93200554caa06170ffdb99c370361cb",
+      "sha256Vi": "ba8141c79bbb9b52ee1ee7e16e9d75acd93200554caa06170ffdb99c370361cb"
+    },
+    "fig-6-4-1": {
+      "id": "fig-6-4-1",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/uoc-luong",
+      "figCodes": [
+        "6.4.1"
+      ],
+      "srcEn": "/figs/ch06/fig-6-4-1.png",
+      "srcVi": "/figs-vi/ch06/fig-6-4-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.4.1 Flowchart for use in deciding whether the reliability factor should be $z$, $t$, or $t'$ when making inferences about the difference between two population means. (*Use a nonparametric procedure. See Chapter 13.)",
+      "captionVi": "Hình 6.4.1 Lưu đồ quyết định hệ số tin cậy nên là $z$, $t$ hay $t'$ khi suy luận về hiệu hai trung bình quần thể. (*Dùng thủ tục phi tham số. Xem Chương 13.)",
+      "sha256En": "96680377a08ef1be93496ee2c932f43ea50e7b63ec0c6f56981c4f0a1fcb2710",
+      "sha256Vi": "96680377a08ef1be93496ee2c932f43ea50e7b63ec0c6f56981c4f0a1fcb2710"
+    },
+    "fig-6-9-1": {
+      "id": "fig-6-9-1",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/uoc-luong",
+      "figCodes": [
+        "6.9.1"
+      ],
+      "srcEn": "/figs/ch06/fig-6-9-1.png",
+      "srcVi": "/figs-vi/ch06/fig-6-9-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.9.1 Chi-square distributions for several values of degrees of freedom $k$.",
+      "captionVi": "Hình 6.9.1 Các phân phối khi bình phương với nhiều giá trị bậc tự do $k$.",
+      "sha256En": "1ec6f513eed5028a1295601285933df70e24fff29d4ddfbf66bd41dc7c8e4be3",
+      "sha256Vi": "1ec6f513eed5028a1295601285933df70e24fff29d4ddfbf66bd41dc7c8e4be3"
+    },
+    "fig-6-10-1": {
+      "id": "fig-6-10-1",
+      "chapter": "ch06",
+      "pageUrl": "/ch06/uoc-luong",
+      "figCodes": [
+        "6.10.1"
+      ],
+      "srcEn": "/figs/ch06/fig-6-10-1.png",
+      "srcVi": "/figs-vi/ch06/fig-6-10-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 6.10.1 The *F* distribution for various degrees of freedom.",
+      "captionVi": "Hình 6.10.1 Phân phối *F* với các bậc tự do khác nhau.",
+      "sha256En": "503e4ce3261527e13b6693384a3060a6a297f0f492914968205b0959ef2a8ad8",
+      "sha256Vi": "503e4ce3261527e13b6693384a3060a6a297f0f492914968205b0959ef2a8ad8"
+    },
+    "fig-7-7-1": {
+      "id": "fig-7-7-1",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet-2",
+      "figCodes": [
+        "7.7.1"
+      ],
+      "srcEn": "/figs/ch07/fig-7-7-1.png",
+      "srcVi": "/figs-vi/ch07/fig-7-7-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.7.1 Rejection and nonrejection regions for Example 7.7.1.",
+      "captionVi": "Hình 7.7.1 Miền bác bỏ và miền không bác bỏ cho Ví dụ 7.7.1.",
+      "sha256En": "b9a6e9c93f35d8456e9a157754ae3346f9a57f859dbc51290a849c480a3ff70e",
+      "sha256Vi": "b9a6e9c93f35d8456e9a157754ae3346f9a57f859dbc51290a849c480a3ff70e"
+    },
+    "fig-7-8-1": {
+      "id": "fig-7-8-1",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet-2",
+      "figCodes": [
+        "7.8.1"
+      ],
+      "srcEn": "/figs/ch07/fig-7-8-1.png",
+      "srcVi": "/figs-vi/ch07/fig-7-8-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.8.1 Rejection and nonrejection regions, Example 7.8.1.",
+      "captionVi": "Hình 7.8.1 Miền bác bỏ và miền không bác bỏ, Ví dụ 7.8.1.",
+      "sha256En": "e864e4bc9f61f63179d33f0e36a543ea3b31f36d3bd3c29cbbd2f35349a54a26",
+      "sha256Vi": "e864e4bc9f61f63179d33f0e36a543ea3b31f36d3bd3c29cbbd2f35349a54a26"
+    },
+    "fig-7-9-1": {
+      "id": "fig-7-9-1",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet-2",
+      "figCodes": [
+        "7.9.1"
+      ],
+      "srcEn": "/figs/ch07/fig-7-9-1.png",
+      "srcVi": "/figs-vi/ch07/fig-7-9-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.9.1 Size of &beta; for selected alternative values, Example 7.9.1.",
+      "captionVi": "Hình 7.9.1 Độ lớn của &beta; cho các giá trị đối chọn lọc, Ví dụ 7.9.1.",
+      "sha256En": "5758cce195e27789bb6ba0a936c1197975fb96c7fcafebad675b79078c23226d",
+      "sha256Vi": "5758cce195e27789bb6ba0a936c1197975fb96c7fcafebad675b79078c23226d"
+    },
+    "fig-7-9-2": {
+      "id": "fig-7-9-2",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet-2",
+      "figCodes": [
+        "7.9.2"
+      ],
+      "srcEn": "/figs/ch07/fig-7-9-2.png",
+      "srcVi": "/figs-vi/ch07/fig-7-9-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.9.2 Power curve for Example 7.9.1.",
+      "captionVi": "Hình 7.9.2 Đường cong lực cho Ví dụ 7.9.1.",
+      "sha256En": "c7bad3577697e9eaaf4951a2d4c4fb2a172b734f43d026c84f7d0562791a6839",
+      "sha256Vi": "c7bad3577697e9eaaf4951a2d4c4fb2a172b734f43d026c84f7d0562791a6839"
+    },
+    "fig-7-9-3": {
+      "id": "fig-7-9-3",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet-2",
+      "figCodes": [
+        "7.9.3"
+      ],
+      "srcEn": "/figs/ch07/fig-7-9-3.png",
+      "srcVi": "/figs-vi/ch07/fig-7-9-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.9.3 &beta; calculated for &mu; = 55.",
+      "captionVi": "Hình 7.9.3 &beta; tính cho &mu; = 55.",
+      "sha256En": "6648fa8da37309a0fd5c91406e62edf64afe12dfde8b1e6782c75961d99cf3a2",
+      "sha256Vi": "6648fa8da37309a0fd5c91406e62edf64afe12dfde8b1e6782c75961d99cf3a2"
+    },
+    "fig-7-9-4": {
+      "id": "fig-7-9-4",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet-2",
+      "figCodes": [
+        "7.9.4"
+      ],
+      "srcEn": "/figs/ch07/fig-7-9-4.png",
+      "srcVi": "/figs-vi/ch07/fig-7-9-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.9.4 Power curve for Example 7.9.2.",
+      "captionVi": "Hình 7.9.4 Đường cong lực cho Ví dụ 7.9.2.",
+      "sha256En": "8e6146f3a4a5205baefd74b54409f8ef7550bf94d09b193fdc3f1b0ec4cbb9b1",
+      "sha256Vi": "8e6146f3a4a5205baefd74b54409f8ef7550bf94d09b193fdc3f1b0ec4cbb9b1"
+    },
+    "fig-7-10-1": {
+      "id": "fig-7-10-1",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet-2",
+      "figCodes": [
+        "7.10.1"
+      ],
+      "srcEn": "/figs/ch07/fig-7-10-1.png",
+      "srcVi": "/figs-vi/ch07/fig-7-10-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.10.1 Graphic representation of relationships in determination of sample size to control both type I and type II errors.",
+      "captionVi": "Hình 7.10.1 Minh họa quan hệ khi xác định cỡ mẫu để kiểm soát cả sai lầm loại I và loại II.",
+      "sha256En": "1ae23876d705aaea164a8ccf372cc4b619caaf3326883e814891be59def6ef63",
+      "sha256Vi": "1ae23876d705aaea164a8ccf372cc4b619caaf3326883e814891be59def6ef63"
+    },
+    "fig-7-1-2": {
+      "id": "fig-7-1-2",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet",
+      "figCodes": [
+        "7.1.2"
+      ],
+      "srcEn": "/figs/ch07/fig-7-1-2.png",
+      "srcVi": "/figs-vi/ch07/fig-7-1-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.1.2 Steps in the hypothesis testing procedure.",
+      "captionVi": "Hình 7.1.2 Các bước của quy trình kiểm định giả thuyết.",
+      "sha256En": "11078fbced8d9fbd62d39433341fed964d493d1f0fdce5d0536d1ca35adf2388",
+      "sha256Vi": "11078fbced8d9fbd62d39433341fed964d493d1f0fdce5d0536d1ca35adf2388"
+    },
+    "fig-7-2-1": {
+      "id": "fig-7-2-1",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet",
+      "figCodes": [
+        "7.2.1"
+      ],
+      "srcEn": "/figs/ch07/fig-7-2-1.png",
+      "srcVi": "/figs-vi/ch07/fig-7-2-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.2.1 Rejection and nonrejection regions for Example 7.2.1.",
+      "captionVi": "Hình 7.2.1 Miền bác bỏ và miền không bác bỏ cho Ví dụ 7.2.1.",
+      "sha256En": "c23d4c67af9a68eb93a7d88527fd2cec71a10fb313f347e90b5cd94addf73b3d",
+      "sha256Vi": "c23d4c67af9a68eb93a7d88527fd2cec71a10fb313f347e90b5cd94addf73b3d"
+    },
+    "fig-7-2-2": {
+      "id": "fig-7-2-2",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet",
+      "figCodes": [
+        "7.2.2"
+      ],
+      "srcEn": "/figs/ch07/fig-7-2-2.png",
+      "srcVi": "/figs-vi/ch07/fig-7-2-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.2.2 Rejection and nonrejection regions for Example 7.2.2.",
+      "captionVi": "Hình 7.2.2 Miền bác bỏ và miền không bác bỏ cho Ví dụ 7.2.2.",
+      "sha256En": "7d36fda7fab405d89b90492b13e1754283c03adc0faf46f03a5179640d4653be",
+      "sha256Vi": "7d36fda7fab405d89b90492b13e1754283c03adc0faf46f03a5179640d4653be"
+    },
+    "fig-7-2-3": {
+      "id": "fig-7-2-3",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet",
+      "figCodes": [
+        "7.2.3"
+      ],
+      "srcEn": "/figs/ch07/fig-7-2-3.png",
+      "srcVi": "/figs-vi/ch07/fig-7-2-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.2.3 Rejection and nonrejection regions for Example 7.2.3.",
+      "captionVi": "Hình 7.2.3 Miền bác bỏ và miền không bác bỏ cho Ví dụ 7.2.3.",
+      "sha256En": "6f1f4a1c9376e3de3368575ea00dc701cf248c205383a310800a1d21cc425a86",
+      "sha256Vi": "6f1f4a1c9376e3de3368575ea00dc701cf248c205383a310800a1d21cc425a86"
+    },
+    "fig-7-2-4": {
+      "id": "fig-7-2-4",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet",
+      "figCodes": [
+        "7.2.4"
+      ],
+      "srcEn": "/figs/ch07/fig-7-2-4.png",
+      "srcVi": "/figs-vi/ch07/fig-7-2-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.2.4 Determination of p value for Example 7.2.3.",
+      "captionVi": "Hình 7.2.4 Xác định giá trị p cho Ví dụ 7.2.3.",
+      "sha256En": "3f12155eec5884fe9def6d29ab2ec9502a9e9c1530f22720363c988680466029",
+      "sha256Vi": "3f12155eec5884fe9def6d29ab2ec9502a9e9c1530f22720363c988680466029"
+    },
+    "fig-7-2-5": {
+      "id": "fig-7-2-5",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet",
+      "figCodes": [
+        "7.2.5"
+      ],
+      "srcEn": "/figs/ch07/fig-7-2-5.png",
+      "srcVi": "/figs-vi/ch07/fig-7-2-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.2.5 Rejection and nonrejection regions for Example 7.2.4.",
+      "captionVi": "Hình 7.2.5 Miền bác bỏ và miền không bác bỏ cho Ví dụ 7.2.4.",
+      "sha256En": "dc3ae5b5460e9ca0e8659a775a3252b6ea6c5cf418246d80b30837413a2c6deb",
+      "sha256Vi": "dc3ae5b5460e9ca0e8659a775a3252b6ea6c5cf418246d80b30837413a2c6deb"
+    },
+    "fig-7-3-1": {
+      "id": "fig-7-3-1",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet",
+      "figCodes": [
+        "7.3.1"
+      ],
+      "srcEn": "/figs/ch07/fig-7-3-1.png",
+      "srcVi": "/figs-vi/ch07/fig-7-3-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.3.1 Rejection and nonrejection regions for Example 7.3.1.",
+      "captionVi": "Hình 7.3.1 Miền bác bỏ và miền không bác bỏ cho Ví dụ 7.3.1.",
+      "sha256En": "1a45969cb9d1ae81d2138288a38cbe6cf0a1461d4d0cb0048ff438fc47598f13",
+      "sha256Vi": "1a45969cb9d1ae81d2138288a38cbe6cf0a1461d4d0cb0048ff438fc47598f13"
+    },
+    "fig-7-4-1": {
+      "id": "fig-7-4-1",
+      "chapter": "ch07",
+      "pageUrl": "/ch07/kiem-dinh-gia-thuyet",
+      "figCodes": [
+        "7.4.1"
+      ],
+      "srcEn": "/figs/ch07/fig-7-4-1.png",
+      "srcVi": "/figs-vi/ch07/fig-7-4-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 7.4.1 Rejection and nonrejection regions for Example 7.4.1.",
+      "captionVi": "Hình 7.4.1 Miền bác bỏ và miền không bác bỏ cho Ví dụ 7.4.1.",
+      "sha256En": "bd1674283b16c726ccf784284accbde807fa6d725365fa1fcfe7f7ceebf005f3",
+      "sha256Vi": "bd1674283b16c726ccf784284accbde807fa6d725365fa1fcfe7f7ceebf005f3"
+    },
+    "fig-8-2-1": {
+      "id": "fig-8-2-1",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/phan-tich-phuong-sai",
+      "figCodes": [
+        "8.2.1"
+      ],
+      "srcEn": "/figs/ch08/fig-8-2-1.png",
+      "srcVi": "/figs-vi/ch08/fig-8-2-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.2.1 Allocation of subjects to treatments, completely randomized design.",
+      "captionVi": "Hình 8.2.1 Phân bổ đối tượng vào các nghiệm thức, thiết kế hoàn toàn ngẫu nhiên.",
+      "sha256En": "4c0eaef67107b1688e292118786d534598f8b4b36d7fbcf0119281e19e2ad58c",
+      "sha256Vi": "4c0eaef67107b1688e292118786d534598f8b4b36d7fbcf0119281e19e2ad58c"
+    },
+    "fig-8-2-2": {
+      "id": "fig-8-2-2",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/phan-tich-phuong-sai",
+      "figCodes": [
+        "8.2.2"
+      ],
+      "srcEn": "/figs/ch08/fig-8-2-2.png",
+      "srcVi": "/figs-vi/ch08/fig-8-2-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.2.2 Populations in a completely randomized design when H0 is true and assumptions are met.",
+      "captionVi": "Hình 8.2.2 Các quần thể trong thiết kế hoàn toàn ngẫu nhiên khi H0 đúng và các giả định thỏa mãn.",
+      "sha256En": "7b2a354b7059fd46befa795531115a4b391c0fd738d2d887bee3081d13ac9283",
+      "sha256Vi": "7b2a354b7059fd46befa795531115a4b391c0fd738d2d887bee3081d13ac9283"
+    },
+    "fig-8-2-3": {
+      "id": "fig-8-2-3",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/phan-tich-phuong-sai",
+      "figCodes": [
+        "8.2.3"
+      ],
+      "srcEn": "/figs/ch08/fig-8-2-3.png",
+      "srcVi": "/figs-vi/ch08/fig-8-2-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.2.3 Populations when assumptions hold but H0 is false (no two means equal).",
+      "captionVi": "Hình 8.2.3 Các quần thể khi giả định thỏa nhưng H0 sai (không có hai trung bình nào bằng nhau).",
+      "sha256En": "d41478e1a722fa8fd1142aaa9e2b1d59e61a22cde1f199cf46895920dc76329e",
+      "sha256Vi": "d41478e1a722fa8fd1142aaa9e2b1d59e61a22cde1f199cf46895920dc76329e"
+    },
+    "fig-8-2-4": {
+      "id": "fig-8-2-4",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/phan-tich-phuong-sai",
+      "figCodes": [
+        "8.2.4"
+      ],
+      "srcEn": "/figs/ch08/fig-8-2-4.png",
+      "srcVi": "/figs-vi/ch08/fig-8-2-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.2.4 Selenium content of four meat types (Example 8.2.1).",
+      "captionVi": "Hình 8.2.4 Hàm lượng selen của bốn loại thịt (Ví dụ 8.2.1).",
+      "sha256En": "0c4bf9e685246b78def750f82f695dedb9ec43d0867915bd520ecb163c551dc5",
+      "sha256Vi": "0c4bf9e685246b78def750f82f695dedb9ec43d0867915bd520ecb163c551dc5"
+    },
+    "fig-8-2-5": {
+      "id": "fig-8-2-5",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/phan-tich-phuong-sai",
+      "figCodes": [
+        "8.2.5"
+      ],
+      "srcEn": "/figs/ch08/fig-8-2-5.png",
+      "srcVi": "/figs-vi/ch08/fig-8-2-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.2.5 MINITAB procedure and output for Example 8.2.1.",
+      "captionVi": "Hình 8.2.5 Thủ tục và kết quả MINITAB cho Ví dụ 8.2.1.",
+      "sha256En": "57d32523d8710a718de4a67353b452aa671a8447152e83bdabd0e8a91c849e9f",
+      "sha256Vi": "57d32523d8710a718de4a67353b452aa671a8447152e83bdabd0e8a91c849e9f"
+    },
+    "fig-8-2-6": {
+      "id": "fig-8-2-6",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/phan-tich-phuong-sai",
+      "figCodes": [
+        "8.2.6"
+      ],
+      "srcEn": "/figs/ch08/fig-8-2-6.png",
+      "srcVi": "/figs-vi/ch08/fig-8-2-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.2.6 Partial SAS printout for Example 8.2.1.",
+      "captionVi": "Hình 8.2.6 Kết quả SAS (trích) cho Ví dụ 8.2.1.",
+      "sha256En": "b6605626ff9a92890b9b794aed6fea02fb6333aa8c9244b4b2b7d495a15bae36",
+      "sha256Vi": "b6605626ff9a92890b9b794aed6fea02fb6333aa8c9244b4b2b7d495a15bae36"
+    },
+    "fig-8-2-7": {
+      "id": "fig-8-2-7",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/phan-tich-phuong-sai",
+      "figCodes": [
+        "8.2.7"
+      ],
+      "srcEn": "/figs/ch08/fig-8-2-7.png",
+      "srcVi": "/figs-vi/ch08/fig-8-2-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.2.7 Side-by-side boxplots for Example 8.2.1.",
+      "captionVi": "Hình 8.2.7 Các biểu đồ hộp cạnh nhau cho Ví dụ 8.2.1.",
+      "sha256En": "75db799145b93619ca105bf4144bd66d3bf6a350f486fe579f2c94b0854ae0f4",
+      "sha256Vi": "75db799145b93619ca105bf4144bd66d3bf6a350f486fe579f2c94b0854ae0f4"
+    },
+    "fig-8-2-8": {
+      "id": "fig-8-2-8",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/phan-tich-phuong-sai",
+      "figCodes": [
+        "8.2.8"
+      ],
+      "srcEn": "/figs/ch08/fig-8-2-8.png",
+      "srcVi": "/figs-vi/ch08/fig-8-2-8.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.2.8 SAS multiple comparisons for Example 8.2.1.",
+      "captionVi": "Hình 8.2.8 So sánh bội bằng SAS cho Ví dụ 8.2.1.",
+      "sha256En": "bd6ae6acb2ba55735d869c9d76cf13e5dff980ce361a4f36b35e4bdb256e0497",
+      "sha256Vi": "bd6ae6acb2ba55735d869c9d76cf13e5dff980ce361a4f36b35e4bdb256e0497"
+    },
+    "fig-8-2-9": {
+      "id": "fig-8-2-9",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/phan-tich-phuong-sai",
+      "figCodes": [
+        "8.2.9"
+      ],
+      "srcEn": "/figs/ch08/fig-8-2-9.png",
+      "srcVi": "/figs-vi/ch08/fig-8-2-9.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.2.9 SPSS output for Tukey's HSD, Example 8.2.1.",
+      "captionVi": "Hình 8.2.9 Kết quả SPSS cho HSD của Tukey, Ví dụ 8.2.1.",
+      "sha256En": "ee8c29c23b5fae63a2fa01125d4dd0738ad6d9d7e86cf1d0f6ec15964cdbbf3b",
+      "sha256Vi": "ee8c29c23b5fae63a2fa01125d4dd0738ad6d9d7e86cf1d0f6ec15964cdbbf3b"
+    },
+    "fig-8-2-10": {
+      "id": "fig-8-2-10",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/phan-tich-phuong-sai",
+      "figCodes": [
+        "8.2.10"
+      ],
+      "srcEn": "/figs/ch08/fig-8-2-10.png",
+      "srcVi": "/figs-vi/ch08/fig-8-2-10.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.2.10 SPSS output for Bonferroni's method, Example 8.2.1.",
+      "captionVi": "Hình 8.2.10 Kết quả SPSS cho phương pháp Bonferroni, Ví dụ 8.2.1.",
+      "sha256En": "c78bd158d022d98a1e75755dac3909c76ddc716dba8e7e78c07793defb64f385",
+      "sha256Vi": "c78bd158d022d98a1e75755dac3909c76ddc716dba8e7e78c07793defb64f385"
+    },
+    "fig-8-3-1": {
+      "id": "fig-8-3-1",
+      "chapter": "ch08",
+      "pageUrl": "/ch08/phan-tich-phuong-sai",
+      "figCodes": [
+        "8.3.1"
+      ],
+      "srcEn": "/figs/ch08/fig-8-3-1.png",
+      "srcVi": "/figs-vi/ch08/fig-8-3-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 8.3.1 MINITAB worksheet for Example 8.3.1.",
+      "captionVi": "Hình 8.3.1 Bảng tính MINITAB cho Ví dụ 8.3.1.",
+      "sha256En": "49196950e19b90a92f8a98900e1a145267701eab2f25f793afd0acf72d5d34d0",
+      "sha256Vi": "49196950e19b90a92f8a98900e1a145267701eab2f25f793afd0acf72d5d34d0"
+    },
+    "fig-9-6-1": {
+      "id": "fig-9-6-1",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/he-so-tuong-quan",
+      "figCodes": [
+        "9.6.1"
+      ],
+      "srcEn": "/figs/ch09/fig-9-6-1.png",
+      "srcVi": "/figs-vi/ch09/fig-9-6-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.6.1 A bivariate normal distribution: (a) the joint surface; (b) normally distributed Y given X; (c) normally distributed X given Y.",
+      "captionVi": "Hình 9.6.1 Phân phối chuẩn hai biến: (a) mặt phân phối đồng thời; (b) Y phân phối chuẩn khi X cho trước; (c) X phân phối chuẩn khi Y cho trước.",
+      "sha256En": "aed14ba053d017e2ffc167097d483b5e96ccef639af0c226f134798fae741be7",
+      "sha256Vi": "aed14ba053d017e2ffc167097d483b5e96ccef639af0c226f134798fae741be7"
+    },
+    "fig-9-2-1": {
+      "id": "fig-9-2-1",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "figCodes": [
+        "9.2.1"
+      ],
+      "srcEn": "/figs/ch09/fig-9-2-1.png",
+      "srcVi": "/figs-vi/ch09/fig-9-2-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.2.1 Representation of the simple linear regression model.",
+      "captionVi": "Hình 9.2.1 Minh họa mô hình hồi quy tuyến tính đơn.",
+      "sha256En": "222fa56c515447d857feb6878ba5614452945453a03532021c5ba91077762e59",
+      "sha256Vi": "222fa56c515447d857feb6878ba5614452945453a03532021c5ba91077762e59"
+    },
+    "fig-9-3-1": {
+      "id": "fig-9-3-1",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "figCodes": [
+        "9.3.1"
+      ],
+      "srcEn": "/figs/ch09/fig-9-3-1.png",
+      "srcVi": "/figs-vi/ch09/fig-9-3-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.3.1 Scatter diagram of data in Table 9.3.1 (waist circumference vs. deep abdominal AT).",
+      "captionVi": "Hình 9.3.1 Biểu đồ phân tán dữ liệu Bảng 9.3.1 (vòng eo so với mô mỡ bụng sâu AT).",
+      "sha256En": "6b673d78b4da21f4e5134c62a357c67e4cfd472dbef43c2e10ec86643117ab65",
+      "sha256Vi": "6b673d78b4da21f4e5134c62a357c67e4cfd472dbef43c2e10ec86643117ab65"
+    },
+    "fig-9-3-3": {
+      "id": "fig-9-3-3",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "figCodes": [
+        "9.3.3"
+      ],
+      "srcEn": "/figs/ch09/fig-9-3-3.png",
+      "srcVi": "/figs-vi/ch09/fig-9-3-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.3.3 Original data and least-squares line for Example 9.3.1.",
+      "captionVi": "Hình 9.3.3 Dữ liệu gốc và đường bình phương tối thiểu của Ví dụ 9.3.1.",
+      "sha256En": "bca2dc9251d44faf428cc5b405a48900a0390e6faff42e068427b35f9da6773a",
+      "sha256Vi": "bca2dc9251d44faf428cc5b405a48900a0390e6faff42e068427b35f9da6773a"
+    },
+    "fig-9-4-1": {
+      "id": "fig-9-4-1",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "figCodes": [
+        "9.4.1"
+      ],
+      "srcEn": "/figs/ch09/fig-9-4-1.png",
+      "srcVi": "/figs-vi/ch09/fig-9-4-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.4.1 Population conditions that may prevent rejection of $H_0: \\beta_1 = 0$: (a) weak linear relationship; (b) curvilinear relationship.",
+      "captionVi": "Hình 9.4.1 Các tình huống quần thể có thể khiến không bác bỏ $H_0: \\beta_1 = 0$: (a) liên hệ tuyến tính yếu; (b) liên hệ đường cong.",
+      "sha256En": "775c7146bbe6600f4326e1c28e9e42d33a097b00bd8ceabfeb78224e770baada",
+      "sha256Vi": "775c7146bbe6600f4326e1c28e9e42d33a097b00bd8ceabfeb78224e770baada"
+    },
+    "fig-9-4-2": {
+      "id": "fig-9-4-2",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "figCodes": [
+        "9.4.2"
+      ],
+      "srcEn": "/figs/ch09/fig-9-4-2.png",
+      "srcVi": "/figs-vi/ch09/fig-9-4-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.4.2 Population conditions that may cause rejection of $H_0: \\beta_1 = 0$: (a) useful linear relationship; (b) good linear fit improvable by a curve.",
+      "captionVi": "Hình 9.4.2 Các tình huống quần thể có thể dẫn tới bác bỏ $H_0: \\beta_1 = 0$: (a) liên hệ tuyến tính hữu ích; (b) khớp tuyến tính tốt nhưng đường cong còn tốt hơn.",
+      "sha256En": "505856d66897593bd8403e7dfc9402e737db8b8358bc1985c1333ff234fea1ed",
+      "sha256Vi": "505856d66897593bd8403e7dfc9402e737db8b8358bc1985c1333ff234fea1ed"
+    },
+    "fig-9-4-3": {
+      "id": "fig-9-4-3",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "figCodes": [
+        "9.4.3"
+      ],
+      "srcEn": "/figs/ch09/fig-9-4-3.png",
+      "srcVi": "/figs-vi/ch09/fig-9-4-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.4.3 Scatter diagram, sample regression line, and $\\bar{y}$ line for Example 9.3.1.",
+      "captionVi": "Hình 9.4.3 Biểu đồ phân tán, đường hồi quy mẫu và đường $\\bar{y}$ của Ví dụ 9.3.1.",
+      "sha256En": "63897c3e1848dd9149fbaf6229a320528889534f7ae465d22bb4343ef91abb86",
+      "sha256Vi": "63897c3e1848dd9149fbaf6229a320528889534f7ae465d22bb4343ef91abb86"
+    },
+    "fig-9-4-4": {
+      "id": "fig-9-4-4",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "figCodes": [
+        "9.4.4"
+      ],
+      "srcEn": "/figs/ch09/fig-9-4-4.png",
+      "srcVi": "/figs-vi/ch09/fig-9-4-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.4.4 Total, explained, and unexplained deviations for a selected Y value.",
+      "captionVi": "Hình 9.4.4 Độ lệch toàn phần, độ lệch được giải thích và độ lệch chưa được giải thích cho một giá trị Y chọn trước.",
+      "sha256En": "f09632521531d202fdd65032bae83870cd2e86b2a40741d3cf6de8a778a3d526",
+      "sha256Vi": "f09632521531d202fdd65032bae83870cd2e86b2a40741d3cf6de8a778a3d526"
+    },
+    "fig-9-4-5": {
+      "id": "fig-9-4-5",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "figCodes": [
+        "9.4.5"
+      ],
+      "srcEn": "/figs/ch09/fig-9-4-5.png",
+      "srcVi": "/figs-vi/ch09/fig-9-4-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.4.5 $r^2$ as a measure of closeness-of-fit of the sample regression line.",
+      "captionVi": "Hình 9.4.5 $r^2$ như một thước đo độ khít của đường hồi quy mẫu.",
+      "sha256En": "bdd3812f967e15b2fd107d6aa6c06ba117ff111a87f705e324a614e1bad91498",
+      "sha256Vi": "bdd3812f967e15b2fd107d6aa6c06ba117ff111a87f705e324a614e1bad91498"
+    },
+    "fig-9-4-6": {
+      "id": "fig-9-4-6",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "figCodes": [
+        "9.4.6"
+      ],
+      "srcEn": "/figs/ch09/fig-9-4-6.png",
+      "srcVi": "/figs-vi/ch09/fig-9-4-6.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.4.6 (a) Direct, (b) inverse, and (c) no linear relationship between X and Y.",
+      "captionVi": "Hình 9.4.6 Liên hệ tuyến tính (a) thuận, (b) nghịch và (c) không có liên hệ tuyến tính giữa X và Y.",
+      "sha256En": "1dae765836d9468e3a5b8960b8dfc18bca227fd51ad82f0c2c18137ddf08b718",
+      "sha256Vi": "1dae765836d9468e3a5b8960b8dfc18bca227fd51ad82f0c2c18137ddf08b718"
+    },
+    "fig-9-4-7": {
+      "id": "fig-9-4-7",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "figCodes": [
+        "9.4.7"
+      ],
+      "srcEn": "/figs/ch09/fig-9-4-7.png",
+      "srcVi": "/figs-vi/ch09/fig-9-4-7.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.4.7 Residual plots: (a) random pattern (assumptions met); (b) non-random pattern (linearity violated); (c) funnel pattern (equal variances violated).",
+      "captionVi": "Hình 9.4.7 Biểu đồ phần dư: (a) ngẫu nhiên (thỏa giả định); (b) không ngẫu nhiên (vi phạm tuyến tính); (c) hình phễu (vi phạm phương sai bằng nhau).",
+      "sha256En": "d362751f897f0b60fb9b236eb86439fff7a429197fab82a81473abee0ba7f632",
+      "sha256Vi": "d362751f897f0b60fb9b236eb86439fff7a429197fab82a81473abee0ba7f632"
+    },
+    "fig-9-4-8": {
+      "id": "fig-9-4-8",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "figCodes": [
+        "9.4.8"
+      ],
+      "srcEn": "/figs/ch09/fig-9-4-8.png",
+      "srcVi": "/figs-vi/ch09/fig-9-4-8.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.4.8 Residual plot of data from Example 9.3.1.",
+      "captionVi": "Hình 9.4.8 Biểu đồ phần dư của dữ liệu Ví dụ 9.3.1.",
+      "sha256En": "4716b4b6ab0b20e7a7058d80984304184718ea427c6e8e48c6672d471e06ab27",
+      "sha256Vi": "4716b4b6ab0b20e7a7058d80984304184718ea427c6e8e48c6672d471e06ab27"
+    },
+    "fig-9-5-1": {
+      "id": "fig-9-5-1",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "figCodes": [
+        "9.5.1"
+      ],
+      "srcEn": "/figs/ch09/fig-9-5-1.png",
+      "srcVi": "/figs-vi/ch09/fig-9-5-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.5.1 Simultaneous (a) confidence intervals and (b) prediction intervals for Example 9.3.1.",
+      "captionVi": "Hình 9.5.1 (a) Khoảng tin cậy đồng thời và (b) khoảng dự báo đồng thời cho Ví dụ 9.3.1.",
+      "sha256En": "3adf59bb716b5a88f56a4aaa41dae691178c2c9b958c984207836b21618ba5c3",
+      "sha256Vi": "3adf59bb716b5a88f56a4aaa41dae691178c2c9b958c984207836b21618ba5c3"
+    },
+    "fig-9-5-2": {
+      "id": "fig-9-5-2",
+      "chapter": "ch09",
+      "pageUrl": "/ch09/hoi-quy-tuyen-tinh",
+      "figCodes": [
+        "9.5.2"
+      ],
+      "srcEn": "/figs/ch09/fig-9-5-2.png",
+      "srcVi": "/figs-vi/ch09/fig-9-5-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 9.5.2 Partial SAS printout for the data of Example 9.3.1.",
+      "captionVi": "Hình 9.5.2 Kết quả SAS rút gọn cho dữ liệu Ví dụ 9.3.1.",
+      "sha256En": "e9b6b8dc0a00654a7252134d040b57f23152b3746d64a8107d612d4ad3f0f506",
+      "sha256Vi": "e9b6b8dc0a00654a7252134d040b57f23152b3746d64a8107d612d4ad3f0f506"
+    },
+    "fig-10-2-1": {
+      "id": "fig-10-2-1",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/hoi-quy-boi",
+      "figCodes": [
+        "10.2.1"
+      ],
+      "srcEn": "/figs/ch10/fig-10-2-1.png",
+      "srcVi": "/figs-vi/ch10/fig-10-2-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.2.1 Multiple regression plane and scatter of points.",
+      "captionVi": "Hình 10.2.1 Mặt phẳng hồi quy bội và đám mây điểm quan sát.",
+      "sha256En": "02ad12268b2f46a6d1f8746c3f17b185a09f197dc69496885bcee1ec92599f95",
+      "sha256Vi": "02ad12268b2f46a6d1f8746c3f17b185a09f197dc69496885bcee1ec92599f95"
+    },
+    "fig-10-3-1": {
+      "id": "fig-10-3-1",
+      "chapter": "ch10",
+      "pageUrl": "/ch10/hoi-quy-boi",
+      "figCodes": [
+        "10.3.1"
+      ],
+      "srcEn": "/figs/ch10/fig-10-3-1.png",
+      "srcVi": "/figs-vi/ch10/fig-10-3-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 10.3.1 SPSS matrix scatter plot of the data in Table 10.3.1 (CDA, age, education level).",
+      "captionVi": "Hình 10.3.1 Ma trận biểu đồ phân tán SPSS của dữ liệu Bảng 10.3.1 (CDA, tuổi, trình độ học vấn).",
+      "sha256En": "41a9d584bb567fcde6a0d8e87ebe55b1400a1226df8df9957eb67199f66590a3",
+      "sha256Vi": "41a9d584bb567fcde6a0d8e87ebe55b1400a1226df8df9957eb67199f66590a3"
+    },
+    "fig-11-4-1": {
+      "id": "fig-11-4-1",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/hoi-quy-logistic",
+      "figCodes": [
+        "11.4.1"
+      ],
+      "srcEn": "/figs/ch11/fig-11-4-1.png",
+      "srcVi": "/figs-vi/ch11/fig-11-4-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.4.1 SAS PROC LOGISTIC output for Table 11.4.2 (Example 11.4.1).",
+      "captionVi": "Hình 11.4.1 Kết quả SAS PROC LOGISTIC cho Bảng 11.4.2 (Ví dụ 11.4.1).",
+      "sha256En": "85d0b89e34684d8b7db4aff521673532feeb1a9d39f87d03424b65548d46771d",
+      "sha256Vi": "85d0b89e34684d8b7db4aff521673532feeb1a9d39f87d03424b65548d46771d"
+    },
+    "fig-11-4-3": {
+      "id": "fig-11-4-3",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/hoi-quy-logistic",
+      "figCodes": [
+        "11.4.3"
+      ],
+      "srcEn": "/figs/ch11/fig-11-4-3.png",
+      "srcVi": "/figs-vi/ch11/fig-11-4-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.4.3 Estimated probabilities of attending rehabilitation by age (Example 11.4.2).",
+      "captionVi": "Hình 11.4.3 Xác suất tham gia phục hồi chức năng ước tính theo tuổi (Ví dụ 11.4.2).",
+      "sha256En": "92fc765981c7833a3596cd934b340512e0d89c36e9297fef3d299f978e2e86e7",
+      "sha256Vi": "92fc765981c7833a3596cd934b340512e0d89c36e9297fef3d299f978e2e86e7"
+    },
+    "fig-11-1": {
+      "id": "fig-11-1",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/hoi-quy-mo-rong",
+      "figCodes": [
+        "11.1.1"
+      ],
+      "srcEn": "/figs/ch11/fig-11-1.png",
+      "srcVi": "/figs-vi/ch11/fig-11-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.1.1 Box-and-whisker plots of the raw and log10-transformed THC concentrations (Example 11.1.1).",
+      "captionVi": "Hình 11.1.1 Biểu đồ hộp–râu của nồng độ THC thô và sau biến đổi log10 (Ví dụ 11.1.1).",
+      "sha256En": "f34913e0ada81f90dc669b8cec1d373f5624ff64755aa2759c7031ecf48a7ccd",
+      "sha256Vi": "f34913e0ada81f90dc669b8cec1d373f5624ff64755aa2759c7031ecf48a7ccd"
+    },
+    "fig-11-2-1": {
+      "id": "fig-11-2-1",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/hoi-quy-mo-rong",
+      "figCodes": [
+        "11.2.1"
+      ],
+      "srcEn": "/figs/ch11/fig-11-2-1.png",
+      "srcVi": "/figs-vi/ch11/fig-11-2-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.2.1 Birth weights versus gestation: smoking (●) and nonsmoking (▲) mothers.",
+      "captionVi": "Hình 11.2.1 Cân nặng lúc sinh theo tuổi thai: mẹ hút thuốc (●) và mẹ không hút thuốc (▲).",
+      "sha256En": "a947b39bfb49c553e684d93c82bb569fab34c04621655d7db93c6853760cd115",
+      "sha256Vi": "a947b39bfb49c553e684d93c82bb569fab34c04621655d7db93c6853760cd115"
+    },
+    "fig-11-2-3": {
+      "id": "fig-11-2-3",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/hoi-quy-mo-rong",
+      "figCodes": [
+        "11.2.3"
+      ],
+      "srcEn": "/figs/ch11/fig-11-2-3.png",
+      "srcVi": "/figs-vi/ch11/fig-11-2-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.2.3 Scatter with the two fitted parallel regression lines (Example 11.2.1).",
+      "captionVi": "Hình 11.2.3 Đám mây điểm cùng hai đường hồi quy song song đã khớp (Ví dụ 11.2.1).",
+      "sha256En": "55c57e92c7800beca957f2940d4fd0a4e401eca686137b1b54d2c84eccb69d5d",
+      "sha256Vi": "55c57e92c7800beca957f2940d4fd0a4e401eca686137b1b54d2c84eccb69d5d"
+    },
+    "fig-11-2-4": {
+      "id": "fig-11-2-4",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/hoi-quy-mo-rong",
+      "figCodes": [
+        "11.2.4"
+      ],
+      "srcEn": "/figs/ch11/fig-11-2-4.png",
+      "srcVi": "/figs-vi/ch11/fig-11-2-4.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.2.4 Scatter of effectiveness by age: treatments A, B, C (Example 11.2.3).",
+      "captionVi": "Hình 11.2.4 Đám mây điểm hiệu quả theo tuổi: các liệu pháp A, B, C (Ví dụ 11.2.3).",
+      "sha256En": "f203d370a0206449b7e6277bae1c004fb7c5790b394babe181ed049da655047c",
+      "sha256Vi": "f203d370a0206449b7e6277bae1c004fb7c5790b394babe181ed049da655047c"
+    },
+    "fig-11-2-5": {
+      "id": "fig-11-2-5",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/hoi-quy-mo-rong",
+      "figCodes": [
+        "11.2.5"
+      ],
+      "srcEn": "/figs/ch11/fig-11-2-5.png",
+      "srcVi": "/figs-vi/ch11/fig-11-2-5.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.2.5 MINITAB printout for the interaction model (Example 11.2.3).",
+      "captionVi": "Hình 11.2.5 Kết quả MINITAB của mô hình có tương tác (Ví dụ 11.2.3).",
+      "sha256En": "0f6feb24f0a29d59ee8154d449f92e65ce8dd67cdef1992403ee2b4fbd608c60",
+      "sha256Vi": "0f6feb24f0a29d59ee8154d449f92e65ce8dd67cdef1992403ee2b4fbd608c60"
+    },
+    "fig-11-3-1": {
+      "id": "fig-11-3-1",
+      "chapter": "ch11",
+      "pageUrl": "/ch11/hoi-quy-mo-rong",
+      "figCodes": [
+        "11.3.1"
+      ],
+      "srcEn": "/figs/ch11/fig-11-3-1.png",
+      "srcVi": "/figs-vi/ch11/fig-11-3-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 11.3.1 MINITAB stepwise procedure and output (Example 11.3.1).",
+      "captionVi": "Hình 11.3.1 Thủ tục từng bước và kết quả MINITAB (Ví dụ 11.3.1).",
+      "sha256En": "c9b9aa438134f01e0fc2f227cf85a6915140120ab793f7fae273d1e970784b35",
+      "sha256Vi": "c9b9aa438134f01e0fc2f227cf85a6915140120ab793f7fae273d1e970784b35"
+    },
+    "fig-12-8-1": {
+      "id": "fig-12-8-1",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/dong-nhat-nguy-co-song-con",
+      "figCodes": [
+        "12.8.1"
+      ],
+      "srcEn": "/figs/ch12/fig-12-8-1.png",
+      "srcVi": "/figs-vi/ch12/fig-12-8-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.8.1 Patients entering a study at different times with known (filled circle) and censored (open circle) survival times.",
+      "captionVi": "Hình 12.8.1 Bệnh nhân vào nghiên cứu ở các thời điểm khác nhau với thời gian sống còn đã biết (chấm đặc) và bị kiểm duyệt (vòng tròn rỗng).",
+      "sha256En": "f6af36d9aefb92945e2dd6bd67d5b57915c1bf8394b32dd45bc612a23aac4804",
+      "sha256Vi": "f6af36d9aefb92945e2dd6bd67d5b57915c1bf8394b32dd45bc612a23aac4804"
+    },
+    "fig-12-8-2": {
+      "id": "fig-12-8-2",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/dong-nhat-nguy-co-song-con",
+      "figCodes": [
+        "12.8.2"
+      ],
+      "srcEn": "/figs/ch12/fig-12-8-2.png",
+      "srcVi": "/figs-vi/ch12/fig-12-8-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.8.2 Kaplan–Meier survival curves, Example 12.8.1, showing median survival times and 5-year (60-month) survival rates (73% low-grade vs. 7% high-grade).",
+      "captionVi": "Hình 12.8.2 Đường cong sống còn Kaplan–Meier, Ví dụ 12.8.1, thể hiện thời gian sống còn trung vị và tỷ lệ sống còn 5 năm (60 tháng): 73% nhóm độ thấp so với 7% nhóm độ cao.",
+      "sha256En": "850d006af830f152aca4c2ab32f0e86dbb524e24318a25798dad1fef9c894ba1",
+      "sha256Vi": "850d006af830f152aca4c2ab32f0e86dbb524e24318a25798dad1fef9c894ba1"
+    },
+    "fig-12-8-3": {
+      "id": "fig-12-8-3",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/dong-nhat-nguy-co-song-con",
+      "figCodes": [
+        "12.8.3"
+      ],
+      "srcEn": "/figs/ch12/fig-12-8-3.png",
+      "srcVi": "/figs-vi/ch12/fig-12-8-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.8.3 SPSS output for Examples 12.8.1 and 12.8.2 (survival functions, means/medians, log-rank / Breslow / Tarone–Ware comparisons).",
+      "captionVi": "Hình 12.8.3 Kết quả SPSS cho Ví dụ 12.8.1 và 12.8.2 (hàm sống còn, số trung bình/trung vị, các so sánh log-rank / Breslow / Tarone–Ware).",
+      "sha256En": "fd553d243f7f71ca37c283f23762276e94ac93fb08d91de282e514d516ae9e86",
+      "sha256Vi": "fd553d243f7f71ca37c283f23762276e94ac93fb08d91de282e514d516ae9e86"
+    },
+    "fig-12-3-1": {
+      "id": "fig-12-3-1",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/kiem-dinh-chi-binh-phuong",
+      "figCodes": [
+        "12.3.1"
+      ],
+      "srcEn": "/figs/ch12/fig-12-3-1.png",
+      "srcVi": "/figs-vi/ch12/fig-12-3-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.3.1 A normal distribution showing the relative frequency of occurrence of values less than or equal to $x_0$.",
+      "captionVi": "Hình 12.3.1 Phân phối chuẩn thể hiện tần số tương đối của các giá trị nhỏ hơn hoặc bằng $x_0$ (phần diện tích tô đậm).",
+      "sha256En": "87272222123b6931d100dec3f0c581d827d0ff867c1abbc551d93e860d73db05",
+      "sha256Vi": "87272222123b6931d100dec3f0c581d827d0ff867c1abbc551d93e860d73db05"
+    },
+    "fig-12-3-2": {
+      "id": "fig-12-3-2",
+      "chapter": "ch12",
+      "pageUrl": "/ch12/kiem-dinh-chi-binh-phuong",
+      "figCodes": [
+        "12.3.2"
+      ],
+      "srcEn": "/figs/ch12/fig-12-3-2.png",
+      "srcVi": "/figs-vi/ch12/fig-12-3-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 12.3.2 MINITAB output for Example 12.3.4 (chi-square goodness-of-fit test against a uniform distribution).",
+      "captionVi": "Hình 12.3.2 Kết quả MINITAB cho Ví dụ 12.3.4 (kiểm định chi-bình phương độ phù hợp với phân phối đều).",
+      "sha256En": "29a6c6ebd8b75f18c73970fcebd13fc1b834c0fd6e71f7da55fdfb2ff703f103",
+      "sha256Vi": "29a6c6ebd8b75f18c73970fcebd13fc1b834c0fd6e71f7da55fdfb2ff703f103"
+    },
+    "fig-13-7-1": {
+      "id": "fig-13-7-1",
+      "chapter": "ch13",
+      "pageUrl": "/ch13/thong-ke-phi-tham-so-tiep",
+      "figCodes": [
+        "13.7.1"
+      ],
+      "srcEn": "/figs/ch13/fig-13-7-1.png",
+      "srcVi": "/figs-vi/ch13/fig-13-7-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 13.7.1 $F_S(x)$ and $F_T(x)$ for Example 13.7.1 ($D \\approx .16$ at $x = 81$).",
+      "captionVi": "Hình 13.7.1 $F_S(x)$ và $F_T(x)$ cho Ví dụ 13.7.1 ($D \\approx 0{,}16$ tại $x = 81$).",
+      "sha256En": "033bb28261502afa66cea939cfdcb237eb9b28f42a7c968574f44c891cd1a6f6",
+      "sha256Vi": "033bb28261502afa66cea939cfdcb237eb9b28f42a7c968574f44c891cd1a6f6"
+    },
+    "fig-13-7-2": {
+      "id": "fig-13-7-2",
+      "chapter": "ch13",
+      "pageUrl": "/ch13/thong-ke-phi-tham-so-tiep",
+      "figCodes": [
+        "13.7.2"
+      ],
+      "srcEn": "/figs/ch13/fig-13-7-2.png",
+      "srcVi": "/figs-vi/ch13/fig-13-7-2.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 13.7.2 StatXact output for Example 13.7.1 (observed $D = .156$, exact two-sided $p = .3447$).",
+      "captionVi": "Hình 13.7.2 Kết quả StatXact cho Ví dụ 13.7.1 ($D$ quan sát $= 0{,}156$; $p$ chính xác hai phía $= 0{,}3447$).",
+      "sha256En": "1c67f8e02784244ec81721d1865e9a3fab011c538a27eb2f049003d2b4e88c76",
+      "sha256Vi": "1c67f8e02784244ec81721d1865e9a3fab011c538a27eb2f049003d2b4e88c76"
+    },
+    "fig-13-7-3": {
+      "id": "fig-13-7-3",
+      "chapter": "ch13",
+      "pageUrl": "/ch13/thong-ke-phi-tham-so-tiep",
+      "figCodes": [
+        "13.7.3"
+      ],
+      "srcEn": "/figs/ch13/fig-13-7-3.png",
+      "srcVi": "/figs-vi/ch13/fig-13-7-3.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 13.7.3 Correct calculation of $D$ on fictitious data (correct $D = \\lvert .5 - .2 \\rvert = .3$).",
+      "captionVi": "Hình 13.7.3 Cách tính đúng $D$ trên số liệu giả định ($D$ đúng $= \\lvert 0{,}5 - 0{,}2 \\rvert = 0{,}3$).",
+      "sha256En": "d41adae63b7287b1be86b0ebff7c1fdd38229cabc0ddcb0aef8e89e5f8dfec83",
+      "sha256Vi": "d41adae63b7287b1be86b0ebff7c1fdd38229cabc0ddcb0aef8e89e5f8dfec83"
+    },
+    "fig-13-5-1": {
+      "id": "fig-13-5-1",
+      "chapter": "ch13",
+      "pageUrl": "/ch13/thong-ke-phi-tham-so",
+      "figCodes": [
+        "13.5.1"
+      ],
+      "srcEn": "/figs/ch13/fig-13-5-1.png",
+      "srcVi": "/figs-vi/ch13/fig-13-5-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 13.5.1 MINITAB procedure and output for Example 13.5.1 (Mood median test: chi-square = 2.33, df = 1, p = .127; overall median 33.5).",
+      "captionVi": "Hình 13.5.1 Quy trình và kết quả MINITAB cho Ví dụ 13.5.1 (kiểm định trung vị Mood: chi-bình phương = 2,33; df = 1; p = 0,127; trung vị chung 33,5).",
+      "sha256En": "5b1ee96b869b7647eb1a2062363697c5a69fd304b4fd68ec098d86b956bcfce0",
+      "sha256Vi": "5b1ee96b869b7647eb1a2062363697c5a69fd304b4fd68ec098d86b956bcfce0"
+    },
+    "fig-13-6-1": {
+      "id": "fig-13-6-1",
+      "chapter": "ch13",
+      "pageUrl": "/ch13/thong-ke-phi-tham-so",
+      "figCodes": [
+        "13.6.1"
+      ],
+      "srcEn": "/figs/ch13/fig-13-6-1.png",
+      "srcVi": "/figs-vi/ch13/fig-13-6-1.png",
+      "viStatus": "pending",
+      "captionEn": "Fig. 13.6.1 Mann-Whitney test rejection regions for the three sets of hypotheses (one-sided lower, one-sided upper, two-sided).",
+      "captionVi": "Hình 13.6.1 Miền bác bỏ của kiểm định Mann-Whitney cho ba bộ giả thuyết (một phía dưới, một phía trên, hai phía).",
+      "sha256En": "0b2b0d02046b0b4e9039a2ec1de0d401961e2178cdfe85974bb142b340a93194",
+      "sha256Vi": "0b2b0d02046b0b4e9039a2ec1de0d401961e2178cdfe85974bb142b340a93194"
+    }
+  }
+}
