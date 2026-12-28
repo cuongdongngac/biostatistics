@@ -10,7 +10,7 @@ aside: false
      TODO: sửa badge, tiêu đề, mô tả, 2 nút bên dưới. Khung CSS giữ nguyên. -->
 <div class="book-hero">
   <div class="book-hero-cover">
-    <img src="/figs/cover.jpg" alt="{{TEN_SACH}} Book Cover" />
+    <img src="/figs/cover.png" alt="{{TEN_SACH}} Book Cover" />
   </div>
   <div class="book-hero-info">
     <div class="book-hero-badge">Trọn bộ {{TONG_SO_PHAN}} phần · Song ngữ Anh–Việt · Offline PWA</div>
