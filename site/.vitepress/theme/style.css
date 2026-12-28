@@ -593,3 +593,7 @@ html[data-bilingual-mode='both'] .chapter-pill {
   display: block;
   padding: 8px 0;
 }
+
+/* ?n nút ?nh EN|VI trên navbar (th?a) — gi? nút chuy?n du?i m?i hình */
+.fig-lang-nav { display: none !important; }
+
