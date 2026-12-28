@@ -3,8 +3,8 @@ title: "Chapter 8: Analysis of Variance"
 description: "Chương 8: Phân tích phương sai — thiết kế hoàn toàn ngẫu nhiên, khối đầy đủ ngẫu nhiên, đo lặp lại và thí nghiệm giai thừa"
 aside: false
 prev:
-  text: "<span class=\"nav-bi\"><span class=\"nav-vi\">Kiểm định giả thuyết</span><span class=\"nav-en\">Hypothesis Testing</span></span>"
-  link: "/ch07/kiem-dinh-gia-thuyet"
+  text: "<span class=\"nav-bi\"><span class=\"nav-vi\">Tỷ lệ, phương sai & lực kiểm định</span><span class=\"nav-en\">Proportions, Variances & Power</span></span>"
+  link: "/ch07/kiem-dinh-gia-thuyet-2"
 next:
   text: "<span class=\"nav-bi\"><span class=\"nav-vi\">Hồi quy tuyến tính đơn</span><span class=\"nav-en\">Simple Linear Regression</span></span>"
   link: "/ch09/hoi-quy-tuyen-tinh"

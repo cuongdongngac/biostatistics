@@ -3,8 +3,8 @@ title: "Chapter 14: Vital Statistics"
 description: "Chương 14: Thống kê sinh tử — tỷ suất tử vong, đo lường sinh sản, đo lường bệnh tật"
 aside: false
 prev:
-  text: "<span class=\"nav-bi\"><span class=\"nav-vi\">Thống kê phi tham số</span><span class=\"nav-en\">Nonparametric Statistics</span></span>"
-  link: "/ch13/thong-ke-phi-tham-so"
+  text: "<span class=\"nav-bi\"><span class=\"nav-vi\">K-S, Kruskal-Wallis, Friedman & Spearman</span><span class=\"nav-en\">Nonparametric (13.7–13.12)</span></span>"
+  link: "/ch13/thong-ke-phi-tham-so-tiep"
 next:
   text: "<span class=\"nav-bi\"><span class=\"nav-vi\">Trang chủ</span><span class=\"nav-en\">Home</span></span>"
   link: "/"

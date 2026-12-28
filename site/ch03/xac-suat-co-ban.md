@@ -7,7 +7,7 @@ prev:
   link: "/ch02/do-luong-mo-ta"
 next:
   text: "<span class=\"nav-bi\"><span class=\"nav-vi\">Phân phối xác suất</span><span class=\"nav-en\">Probability Distributions</span></span>"
-  link: "/ch04/mo-dau-phan-phoi"
+  link: "/ch04/phan-phoi-xac-suat"
 ---
 
 <BiHeading :level="1" anchor="chuong-3" en="Chapter 3: Some Basic Probability Concepts" vi="Chương 3: Một số khái niệm xác suất cơ bản" />

@@ -3,8 +3,8 @@ title: "Chapter 12: The Chi-Square Distribution and the Analysis of Frequencies"
 description: "Chương 12: Phân phối chi-bình phương và phân tích số liệu tần số — tính chất, kiểm định phù hợp, độc lập"
 aside: false
 prev:
-  text: "<span class=\"nav-bi\"><span class=\"nav-vi\">Hồi quy mở rộng</span><span class=\"nav-en\">Extended Regression</span></span>"
-  link: "/ch11/hoi-quy-mo-rong"
+  text: "<span class=\"nav-bi\"><span class=\"nav-vi\">Hồi quy logistic</span><span class=\"nav-en\">Logistic Regression</span></span>"
+  link: "/ch11/hoi-quy-logistic"
 next:
   text: "<span class=\"nav-bi\"><span class=\"nav-vi\">Đồng nhất và kiểm định chính xác</span><span class=\"nav-en\">Homogeneity and Exact Tests</span></span>"
   link: "/ch12/dong-nhat-nguy-co-song-con"

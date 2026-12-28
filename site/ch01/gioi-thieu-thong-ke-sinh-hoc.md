@@ -3,8 +3,8 @@ title: "Chapter 1: Introduction to Biostatistics"
 description: "Chương 1: Giới thiệu thống kê sinh học — khái niệm, biến, thang đo"
 aside: false
 prev:
-  text: "<span class=\"nav-bi\"><span class=\"nav-vi\">Lời mở đầu</span><span class=\"nav-en\">Preface</span></span>"
-  link: "/ch00/loi-mo-dau"
+  text: "<span class=\"nav-bi\"><span class=\"nav-vi\">Trang chủ</span><span class=\"nav-en\">Home</span></span>"
+  link: "/"
 next:
   text: "<span class=\"nav-bi\"><span class=\"nav-vi\">Thống kê mô tả</span><span class=\"nav-en\">Descriptive Statistics</span></span>"
   link: "/ch02/mo-dau-thong-ke-mo-ta"

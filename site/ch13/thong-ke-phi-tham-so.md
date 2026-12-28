@@ -3,8 +3,8 @@ title: "Chapter 13: Nonparametric and Distribution-Free Statistics"
 description: "Chương 13: Thống kê phi tham số — kiểm định dấu, hạng có dấu Wilcoxon, trung vị, Mann-Whitney"
 aside: false
 prev:
-  text: "<span class=\"nav-bi\"><span class=\"nav-vi\">Chi-square và tần số</span><span class=\"nav-en\">Chi-Square</span></span>"
-  link: "/ch12/kiem-dinh-chi-binh-phuong"
+  text: "<span class=\"nav-bi\"><span class=\"nav-vi\">Đồng nhất, nguy cơ & sống còn</span><span class=\"nav-en\">Homogeneity, Risk & Survival</span></span>"
+  link: "/ch12/dong-nhat-nguy-co-song-con"
 next:
   text: "<span class=\"nav-bi\"><span class=\"nav-vi\">KS, Kruskal-Wallis, Friedman, Spearman</span><span class=\"nav-en\">Nonparametrics Continued</span></span>"
   link: "/ch13/thong-ke-phi-tham-so-tiep"

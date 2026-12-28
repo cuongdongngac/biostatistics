@@ -7,7 +7,7 @@ prev:
   link: "/ch02/mo-dau-thong-ke-mo-ta"
 next:
   text: "<span class=\"nav-bi\"><span class=\"nav-vi\">Chương 3 · Xác suất</span><span class=\"nav-en\">Chapter 3 · Probability</span></span>"
-  link: "/ch03/mo-dau-xac-suat"
+  link: "/ch03/xac-suat-co-ban"
 ---
 
 <BiHeading anchor="do-khuynh-huong-trung-tam" en="2.4 Descriptive Statistics: Measures of Central Tendency" vi="2.4 Thống kê mô tả: Các số đo khuynh hướng trung tâm" />

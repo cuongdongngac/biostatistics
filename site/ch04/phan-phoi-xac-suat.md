@@ -3,8 +3,8 @@ title: "Chapter 4: Probability Distributions"
 description: "Chương 4: Phân phối xác suất — rời rạc, nhị thức, Poisson, liên tục, chuẩn và ứng dụng"
 aside: false
 prev:
-  text: "<span class=\"nav-bi\"><span class=\"nav-vi\">Định lý Bayes và test sàng lọc</span><span class=\"nav-en\">Bayes and screening tests</span></span>"
-  link: "/ch03/xac-suat-co-ban#dinh-ly-bayes"
+  text: "<span class=\"nav-bi\"><span class=\"nav-vi\">Xác suất cơ bản</span><span class=\"nav-en\">Basic Probability</span></span>"
+  link: "/ch03/xac-suat-co-ban"
 next:
   text: "<span class=\"nav-bi\"><span class=\"nav-vi\">Lấy mẫu và phân phối mẫu</span><span class=\"nav-en\">Sampling distributions</span></span>"
   link: "/ch05/phan-phoi-mau"
