@@ -1,6 +1,24 @@
 <template>
-  <!-- Compact bottom-left floating install button -->
-  <div v-if="showInstallBtn" class="pwa-install-wrap" role="region" aria-label="Cài đặt ứng dụng đọc sách">
+  <!-- Native 1-tap install banner (appears automatically when beforeinstallprompt fires) -->
+  <div v-if="showInstallBanner" class="pwa-install-banner" role="dialog" aria-label="Cài đặt ứng dụng Biostatistics">
+    <div class="pwa-banner-body">
+      <div class="pwa-banner-title">Cài đặt Biostatistics</div>
+      <div class="pwa-banner-sub">Mở toàn màn hình &amp; đọc sách offline</div>
+    </div>
+    <button type="button" class="pwa-banner-cta" @click="onInstallClick">Cài đặt</button>
+    <button
+      type="button"
+      class="pwa-banner-close"
+      title="Ẩn trong 7 ngày"
+      aria-label="Ẩn thông báo cài đặt 7 ngày"
+      @click="dismissForWeek"
+    >
+      ×
+    </button>
+  </div>
+
+  <!-- Compact bottom-left floating install button (fallback / iOS Safari) -->
+  <div v-else-if="showInstallBtn" class="pwa-install-wrap" role="region" aria-label="Cài đặt ứng dụng đọc sách">
     <button
       type="button"
       class="pwa-install-btn"
@@ -65,7 +83,7 @@
             trình duyệt (<strong>⋮</strong>).
           </li>
           <li>
-            Chọn <strong>Cài đặt ứng dụng</strong> (<em>Install Agentic AI Systems</em>) hoặc
+            Chọn <strong>Cài đặt ứng dụng</strong> (<em>Install Biostatistics</em>) hoặc
             <strong>Thêm vào màn hình chính</strong> (<em>Add to Home Screen</em>).
           </li>
           <li>
@@ -100,6 +118,7 @@ type PwaWindow = Window & {
 };
 
 const showInstallBtn = ref(false);
+const showInstallBanner = ref(false);
 const showGuide = ref(false);
 const updateAvailable = ref(false);
 const isIos = ref(false);
@@ -133,6 +152,7 @@ function isDismissed(): boolean {
 
 function dismissForWeek() {
   showInstallBtn.value = false;
+  showInstallBanner.value = false;
   try {
     window.localStorage.setItem(DISMISS_UNTIL_KEY, String(Date.now() + SEVEN_DAYS_MS));
   } catch {
@@ -145,6 +165,7 @@ function capturePrompt(ev: BeforeInstallPromptEvent | null | undefined) {
   deferredPrompt = ev;
   canNativeInstall.value = true;
   if (!isStandalone() && !isDismissed()) {
+    showInstallBanner.value = true;
     showInstallBtn.value = true;
   }
 }
@@ -162,6 +183,7 @@ function onEarlyPromptReady() {
 
 function onAppInstalled() {
   showInstallBtn.value = false;
+  showInstallBanner.value = false;
   showGuide.value = false;
   canNativeInstall.value = false;
   deferredPrompt = null;
@@ -174,6 +196,7 @@ async function onInstallClick() {
     try {
       await promptEvent.prompt();
       const choice = await promptEvent.userChoice;
+      showInstallBanner.value = false;
       if (choice.outcome === 'accepted') {
         showInstallBtn.value = false;
       }
@@ -182,6 +205,7 @@ async function onInstallClick() {
       canNativeInstall.value = false;
       return;
     } catch {
+      showInstallBanner.value = false;
       deferredPrompt = null;
       (window as PwaWindow).__pwaDeferredPrompt = null;
       canNativeInstall.value = false;
@@ -266,6 +290,75 @@ onBeforeUnmount(() => {
 </script>
 
 <style scoped>
+.pwa-install-banner {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: calc(68px + env(safe-area-inset-bottom, 0px));
+  z-index: 62;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-1);
+  border: 1px solid var(--vp-c-brand-1);
+  box-shadow: 0 12px 32px rgba(13, 122, 95, 0.24);
+  animation: pwa-fade-up 0.22s ease;
+}
+
+.pwa-banner-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.pwa-banner-title {
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--vp-c-text-1);
+}
+
+.pwa-banner-sub {
+  font-size: 12px;
+  line-height: 1.3;
+  color: var(--vp-c-text-2);
+  margin-top: 2px;
+}
+
+.pwa-banner-cta {
+  flex-shrink: 0;
+  border: none;
+  border-radius: 999px;
+  padding: 7px 14px;
+  background: var(--vp-c-brand-1);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.pwa-banner-close {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 50%;
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-2);
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+}
+
 .pwa-install-wrap {
   position: fixed;
   left: 14px;
@@ -278,7 +371,7 @@ onBeforeUnmount(() => {
   border-radius: 999px;
   background: var(--vp-c-brand-1);
   color: #ffffff;
-  box-shadow: 0 8px 24px rgba(37, 99, 235, 0.36);
+  box-shadow: 0 8px 24px rgba(13, 122, 95, 0.36);
   animation: pwa-fade-up 0.22s ease;
 }
 
